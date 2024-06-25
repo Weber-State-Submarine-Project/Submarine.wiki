@@ -55,4 +55,26 @@ You should now be able to SSH using openssh-server:
 ssh -p <# from step 4> <username of account on device>@<ip of device>
 ```
 
+# Connecting to Pi
+
+Steps:
+1. Open a Terminal
+2. Enter the following command:
+   ```bash
+   ssh -X -p 22 cyphr@192.168.1.75
+   ```
+3. Enter the Password of the Pi
+4. You should now have access to the pi
+
+If could not connect to Pi"
+- Ensure to see if the Pi is powered
+- Ensure the IP of pi is correct
+- Ensure you're connect to HARDWARE WiFi network
+
+Note:
+- If Pi is powered cycled, Ensure OpenSSH is still running with the following command: 
+   ```bash
+   sudo systemctl status ssh
+   ```
+
 [Source](https://serverastra.com/docs/Tutorials/Setting-Up-and-Securing-SSH-on-Ubuntu-22.04%3A-A-Comprehensive-Guide)
