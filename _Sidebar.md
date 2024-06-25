@@ -1,2 +1,2 @@
-## Home
+### Home
 - [Project Introduction](overview.md)
