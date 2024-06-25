@@ -1,5 +1,6 @@
 ## Home
-- [Project Introduction](overview.md)
+- [Project Introduction](ProjectIntroduction.md)
+- [Deliverables](Deliverables.md)
 
 ## Installation
 
