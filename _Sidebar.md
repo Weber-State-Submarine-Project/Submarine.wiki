@@ -17,4 +17,4 @@
 
 
 ## Resources
-- [ssh](ssh.md)
+- [SSH](ssh.md)
