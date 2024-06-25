@@ -69,7 +69,7 @@ Steps:
 If could not connect to Pi"
 - Ensure to see if the Pi is powered
 - Ensure the IP of pi is correct
-- Ensure you're connect to HARDWARE WiFi network
+- Ensure you're connected to same WiFi network
 
 Note:
 - If Pi is powered cycled, Ensure OpenSSH is still running with the following command: 
