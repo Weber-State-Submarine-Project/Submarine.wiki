@@ -8,6 +8,7 @@
 
 ## Hardware
 - [Components](Components.md)
+- [R&R Trumpeter Conversion Kit Components](R&R_Trumpeter_Components.md)
 
 ## Software
 - [Simulation](Simulation.md)
