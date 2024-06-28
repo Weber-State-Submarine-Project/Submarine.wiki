@@ -61,7 +61,7 @@ Steps:
 1. Open a Terminal
 2. Enter the following command:
    ```bash
-   ssh -X -p 22 cyphr@192.168.1.75
+   ssh -p <# from step 4> <username of account on device>@<ip of device>
    ```
 3. Enter the Password of the Pi
 4. You should now have access to the pi
