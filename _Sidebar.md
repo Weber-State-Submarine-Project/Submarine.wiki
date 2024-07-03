@@ -13,6 +13,7 @@
 
 ## Software
 - [Simulation](Simulation.md)
+- [Servo_Controller](Servo.md)
 
 ## Testing
 - [Test Plan](TestPlan.md)
