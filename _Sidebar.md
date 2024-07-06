@@ -14,7 +14,7 @@
 ## Software
 - [Simulation](Simulation.md)
 - [Servo_Controller](Servo.md)
-- [Behavior Tree](Behavior Tree)
+- [Behavior Tree](Behavior Tree.md)
 
 ## Testing
 - [Test Plan](TestPlan.md)
