@@ -7,7 +7,7 @@
 * Only maps accurately for rectangular shaped pools.
 * Only maps the pool dimensions, no other objects, ex. floating objects in the pool, ladders, stairs etc.
 
-# User App:
+# User App
 * Displays the received pool map upon completion.
 * Includes a Start/Stop button to start the sub’s navigation.
 * Route completion notification
