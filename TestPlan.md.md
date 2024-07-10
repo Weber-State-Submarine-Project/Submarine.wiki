@@ -5,6 +5,12 @@
 2. Fins can be adjusted/moved
 3. Propeller can spin
 
+## Motor Testing
+
+## Pump Testing
+
+## Battery Testing
+
 ## Pool Testing
 At this point, All individual components should've been tested:
 * Servo Control
