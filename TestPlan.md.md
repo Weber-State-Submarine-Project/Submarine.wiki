@@ -1,6 +1,9 @@
 ## Servo Testing
 
 ## Submarine Built Testing
+1. Submarine can float balanced
+2. Fins can be adjusted/moved
+3. Propeller can spin
 
 ## Pool Testing
 At this point, All individual components should've been tested:
