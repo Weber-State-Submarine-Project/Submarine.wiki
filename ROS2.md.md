@@ -1,5 +1,3 @@
-
-
 # Installing ROS2 Jazzy
 
 Due to the Pi 5 only supporting Ubuntu 23.1 and up, we are forced to used [ROS2 Jazzy](https://docs.ros.org/en/jazzy/Installation/Ubuntu-Install-Debians.html) instead of Humble. Please note that these steps were done on Ubuntu 24.04. [ROS2 Humble?](https://lkseng.github.io/posts/2024/01/07/ros-2-humble-on-raspberrypi-5.html) might work,
@@ -54,4 +52,6 @@ sudo apt upgrade
 ```
 sudo apt install ros-jazzy-desktop
 ```
+
+# Setting Up .bashrc
 
