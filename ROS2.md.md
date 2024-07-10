@@ -55,3 +55,8 @@ sudo apt install ros-jazzy-desktop
 
 # Setting Up .bashrc
 
+Enter the .bashrc file and add the following line at the bottom
+```
+source /opt/ros/jazzy/setup.bash
+```
+
