@@ -16,7 +16,6 @@
 - [Simulation](Simulation.md)
 - [Servo_Controller](Servo.md)
 - [Behavoir Tree](Behavior-Tree.md)
-- [Dependencies](Dependencies)
 
 ## Testing
 - [Test Plan](TestPlan.md)
