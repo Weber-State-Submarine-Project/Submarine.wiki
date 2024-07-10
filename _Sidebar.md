@@ -5,6 +5,7 @@
 ## Installation/Dependencies
 - [Setting up Pi](SettingUpPi.md)
 - [Setting up ROS2](ROS2.md)
+- [Sensor Libraries Intallations](SettingUpSensors.md)
 
 ## Hardware
 - [Components](Components.md)
