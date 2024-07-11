@@ -13,6 +13,7 @@ Test the following:
 1. Submarine can float balanced
 2. Fins can be adjusted/moved
 3. Propeller can spin
+4. Water Tight Cylinder is water proof and not leaking
 
 ## Motor Testing
 Test to see if we can control the motor that propels the submarine, forward and backwards from the pi.
