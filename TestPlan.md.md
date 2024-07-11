@@ -15,6 +15,9 @@ Test the following:
 3. Propeller can spin
 4. Water Tight Cylinder is water proof and not leaking
 
+## Orientation Sensor Testing
+Test to see if we can read data from the sensor
+
 ## Motor Testing
 Test to see if we can control the motor that propels the submarine, forward and backwards from the pi.
 
@@ -29,6 +32,10 @@ Procedures:
 Test to see if we can control when the pump intakes and exhales water from the pi.
 
 ## Battery Testing
+Ensure:
+1. Battery can power Pi
+2. Battery can power all other components: Servo, Motor, Pump, Orientation Sensor, Sonar Sensors
+
 
 ## Pool Testing
 At this point, All individual components should've been tested:
