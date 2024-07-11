@@ -18,6 +18,10 @@ Test the following:
 ## Orientation Sensor Testing
 Test to see if we can read data from the sensor
 
+1. Ensure Orientation Sensor is connected to Pi
+2. Launch the Orientation Sensor Node
+3. Echo topic to ensure receiving accurate data
+
 ## Motor Testing
 Test to see if we can control the motor that propels the submarine, forward and backwards from the pi.
 
