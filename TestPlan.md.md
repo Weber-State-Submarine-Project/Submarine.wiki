@@ -1,13 +1,31 @@
 ## Servo Testing
+Test if we can control 2 servos simultaneously and separately from the pi.
+
+Procedures:
+1. Build.
+2. Ros2 run servo_node servo.
+3. Ros2 run servo_node servo_client.
+4. Insert -1.0 - 1.0 to move the servo.
+
 
 ## Submarine Built Testing
+Test the following:
 1. Submarine can float balanced
 2. Fins can be adjusted/moved
 3. Propeller can spin
 
 ## Motor Testing
+Test to see if we can control the motor that propels the submarine, forward and backwards from the pi.
+
+Procedures:
+1. Ensure hardware is connected correctly.
+2. Power on Pi.
+3. Build.
+4. Launch test_motor.
+5. Connect bluetooth controller.
 
 ## Pump Testing
+Test to see if we can control when the pump intakes and exhales water from the pi.
 
 ## Battery Testing
 
