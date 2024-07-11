@@ -7,6 +7,16 @@ Procedures:
 3. Ros2 run servo_node servo_client.
 4. Insert -1.0 - 1.0 to move the servo.
 
+## Speed Sensor
+Test to ensure we are getting data from the sensor
+
+Procedures:
+
+1. Ensure wires are connected properly
+2. Run Speed Sensor Node
+3. Echo into topic to ensure we are receiving accurate data
+
+Eventually we will also need to ensure this is used properly when generating a map
 
 ## Submarine Built Testing
 Test the following:
