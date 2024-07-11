@@ -18,6 +18,16 @@ Procedures:
 
 Eventually we will also need to ensure this is used properly when generating a map
 
+## Sonar Sensors
+Test to ensure 1, we can receive data from the sonar sensors and 2, we can generate a map with the sensor.
+
+Procedures:
+1. Ensure wires are connected
+2. Launch sonar node
+3. Echo into topic to ensure we are receiving data.
+4. Launch mapping nodes
+5. Open up RVIZ and ensure we are generating a map
+
 ## Submarine Built Testing
 Test the following:
 1. Submarine can float balanced
