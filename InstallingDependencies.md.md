@@ -15,10 +15,10 @@ pip install RPi.GPIO
 * ros-jazzy-slam-toolbox
 * robot_state_publisher
 * octomap_server
-
-NEED TO DECIDE WHAT TO KEEP, THESE ARE ALL PACKAGES I INSTALLED TO MAKE THE SIMULATION RUN, MAY NOT NEED TO INCLUDE ALL
 * ros-jazzy-octomap-msgs
 * liboctomap-dev
+
+NEED TO DECIDE WHAT TO KEEP, THESE ARE ALL PACKAGES I INSTALLED TO MAKE THE SIMULATION RUN, MAY NOT NEED TO INCLUDE ALL IN THE WIKI
 * libzmq3-dev
 * libpcl-dev
 * ros-jazzy-nav2-msgs
