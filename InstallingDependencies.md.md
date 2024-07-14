@@ -5,16 +5,25 @@ pip install RPi.GPIO
 
 # Simulation
 * ros_gz_sim
-* rosbridge_server
+* ros-jazzy-rosbridge-server
 * ros_bt
 * BehaviorTree.CPP
 * BehaviorTree.ROS2
-* ros_gz_bridge
+* ros-jazzy-ros-gz-bridge
 * rviz2
-* robot_localization
-* slam_toolbox
+* ros-jazzy-robot-localization
+* ros-jazzy-slam-toolbox
 * robot_state_publisher
 * octomap_server
+
+NEED TO DECIDE WHAT TO KEEP, THESE ARE ALL PACKAGES I INSTALLED TO MAKE THE SIMULATION RUN, MAY NOT NEED TO INCLUDE ALL
+* ros-jazzy-octomap-msgs
+* liboctomap-dev
+* libzmq3-dev
+* libpcl-dev
+* ros-jazzy-nav2-msgs
+* ros-jazzy-nav2-util
+* ros-jazzy-ros-gz-sim
 
 
 # Physical Submarine
