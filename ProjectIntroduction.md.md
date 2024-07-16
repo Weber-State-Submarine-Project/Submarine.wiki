@@ -6,6 +6,4 @@ Autonomous underwater vehicles (AUVs) hold immense potential for various applica
 
 Relevant background and literature underscore the importance of AUVs in scientific research, marine exploration, and commercial endeavors. Studies by Adham Atyabi (2018) highlight the growing interest in utilizing AUVs for automation and autonomous navigation, citing their ability to collect high-resolution data with minimal human intervention. Additionally, research by Bingbing Zhang (2023) emphasizes the role of AUV technologies for underwater navigation. With the use of sonar images, they have been able to create 3D maps of the ocean floor. Furthermore, works by Sudha Ellison Mathe (2022) discuss the integration of Raspberry Pi-based systems in robotics applications, showcasing their versatility and affordability in developing autonomous platforms.
 
-(Submarine){
 ![submarine](https://github.com/user-attachments/assets/4cc3ca2e-3ecd-40e8-a97a-f69dace253c0)
-}
