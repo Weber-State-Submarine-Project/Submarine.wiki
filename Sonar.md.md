@@ -5,6 +5,7 @@
 [Current Sonar](https://wiki.dfrobot.com/Underwater_Ultrasonic_Obstacle_Avoidance_Sensor_3m_SKU_SEN0598)
 
 Note that in the dfrobot documentation the Arduino wiring diagram/code is correct but the board overview RX and TX are switched the wiring should actually be as follows:
+-------------------------------------------------
 Red line | VCC | power supply input positive pole
 Black line | GND | power ground wire
 white line | RX | UART receiving data line
