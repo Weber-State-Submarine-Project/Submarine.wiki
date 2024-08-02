@@ -4,7 +4,7 @@ pip install RPi.GPIO
 ```
 
 # Simulation
-* (ros_gz_sim)[https://index.ros.org/p/ros_gz_sim/github-gazebosim-ros_gz/#jazzy]
+* [ros_gz_sim](https://index.ros.org/p/ros_gz_sim/github-gazebosim-ros_gz/#jazzy)
 * ros-jazzy-rosbridge-server
 * ros_bt
 * BehaviorTree.CPP
