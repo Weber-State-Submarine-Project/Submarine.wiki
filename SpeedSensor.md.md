@@ -1,1 +1,1 @@
-(Link)[https://www.roboticboat.uk/Microcontrollers/Uno/GarminPaddleWheel/GarminPaddleWheel.html]
+[link](https://www.roboticboat.uk/Microcontrollers/Uno/GarminPaddleWheel/GarminPaddleWheel.html)
