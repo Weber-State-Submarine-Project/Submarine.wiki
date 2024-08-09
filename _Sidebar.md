@@ -11,6 +11,7 @@
 - [Components](Components.md)
 - [R&R Trumpeter Conversion Kit Components](R&R_Trumpeter_Components.md)
 - [Sonar](Sonar.md)
+- [Speed Sensor](SpeedSensor.md)
 
 ## Software
 - [Simulation](Simulation.md)
