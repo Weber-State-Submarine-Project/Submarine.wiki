@@ -1,5 +1,5 @@
 # Autonomous Mapping
-* 3D Map with ±2 meter length/width accuracy and ±0.1 meter depth accuracy
+* 3D Map
 * Sub maintains a distance of 1-3 meters from side walls during mapping 
 * Mapping is completed at the surface
 * Sub must be initially positioned with a wall 1-3 meters to the left and have open space in front.
