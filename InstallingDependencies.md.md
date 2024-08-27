@@ -8,7 +8,7 @@ pip install RPi.GPIO
 * [BehaviorTree.CPP](https://github.com/BehaviorTree/BehaviorTree.CPP)
 * [BehaviorTree.ROS2](https://github.com/BehaviorTree/BehaviorTree.ROS2)
 * ros-jazzy-ros-gz-bridge
-* rviz2
+* [rviz2](https://docs.ros.org/en/jazzy/Tutorials/Intermediate/RViz/RViz-User-Guide/RViz-User-Guide.html#install-or-build-rviz)
 * [ros-jazzy-robot-localization](https://index.ros.org/p/robot_localization/github-cra-ros-pkg-robot_localization/#jazzy)
 * [ros-jazzy-slam-toolbox](https://index.ros.org/p/slam_toolbox/github-SteveMacenski-slam_toolbox/#jazzy)
 * [robot_state_publisher](https://index.ros.org/p/robot_state_publisher/github-ros-robot_state_publisher/#jazzy)
