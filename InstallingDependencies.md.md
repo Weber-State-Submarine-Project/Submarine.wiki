@@ -15,8 +15,6 @@ pip install RPi.GPIO
 * [octomap_server](https://index.ros.org/p/octomap_server/github-OctoMap-octomap_mapping/#jazzy)
 * [ros-jazzy-octomap-msgs](https://index.ros.org/p/octomap_msgs/github-octomap-octomap_msgs/#jazzy)
 * liboctomap-dev
-
-NEED TO DECIDE WHAT TO KEEP, THESE ARE ALL PACKAGES I INSTALLED TO MAKE THE SIMULATION RUN, MAY NOT NEED TO INCLUDE ALL IN THE WIKI
 * libzmq3-dev
 * [libpcl-dev]()
 * [ros-jazzy-nav2-msgs](https://index.ros.org/p/nav2_msgs/github-ros-planning-navigation2/#jazzy)
