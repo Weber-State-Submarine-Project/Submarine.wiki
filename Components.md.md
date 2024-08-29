@@ -13,3 +13,9 @@
 | DC to DC                           | A DC to DC converter for voltage regulation for various hardware components.                                                          | N/A                 | N/A                 | [link](https://www.dimensionengineering.com/products/anyvolt3)                                          |
 | Roboclaw 2x7A Motor Controller     | A motor controller for controlling the bot's motor.                                                  | 7.5V - 34V          | 7A per channel      | [link](https://www.basicmicro.com/Roboclaw-2x7A-Motor-Controller_p_55.html)                |
 | Supplies                           | Various supplies needed for the bot.                                                                  | N/A                 | N/A                 | [link]()                                                                                   |
+
+#Hardware Diagram
+![HardwareDiagram_V2 0 drawio](https://github.com/user-attachments/assets/36e3ef98-6f03-4659-991d-cfac14a07063)
+
+#Hardware Layout
+![HardwareLayout_V1 1 drawio](https://github.com/user-attachments/assets/91e78e6c-a5a2-41e5-806c-863414cd61a9)
