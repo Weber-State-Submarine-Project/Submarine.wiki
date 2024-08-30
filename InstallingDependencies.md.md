@@ -5,7 +5,6 @@ pip install RPi.GPIO
 This code is built on Ros2 Jazzy
 * [ros_gz_sim](https://index.ros.org/p/ros_gz_sim/github-gazebosim-ros_gz/#jazzy)
 * [ros-jazzy-rosbridge-server](https://index.ros.org/p/rosbridge_server/github-RobotWebTools-rosbridge_suite/#jazzy)
-* ros_bt(Included in Repo)
 * [BehaviorTree.CPP](https://github.com/BehaviorTree/BehaviorTree.CPP)
 * [BehaviorTree.ROS2](https://github.com/BehaviorTree/BehaviorTree.ROS2)
 * [ros-jazzy-ros-gz-bridge](https://index.ros.org/p/ros_gz_bridge/#jazzy)
