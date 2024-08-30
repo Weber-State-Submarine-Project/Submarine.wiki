@@ -2,6 +2,7 @@
 ```
 pip install RPi.GPIO
 ```
+This code is built on Ros2 Jazzy
 * [ros_gz_sim](https://index.ros.org/p/ros_gz_sim/github-gazebosim-ros_gz/#jazzy)
 * [ros-jazzy-rosbridge-server](https://index.ros.org/p/rosbridge_server/github-RobotWebTools-rosbridge_suite/#jazzy)
 * ros_bt(Included in Repo)
@@ -14,9 +15,9 @@ pip install RPi.GPIO
 * [robot_state_publisher](https://index.ros.org/p/robot_state_publisher/github-ros-robot_state_publisher/#jazzy)
 * [octomap_server](https://index.ros.org/p/octomap_server/github-OctoMap-octomap_mapping/#jazzy)
 * [ros-jazzy-octomap-msgs](https://index.ros.org/p/octomap_msgs/github-octomap-octomap_msgs/#jazzy)
-* liboctomap-dev
-* libzmq3-dev
+* [liboctomap-dev](https://packages.debian.org/buster/liboctomap-dev)
+* [libzmq3-dev](https://packages.debian.org/buster/libzmq3-dev)
 * [libpcl-dev]()
 * [ros-jazzy-nav2-msgs](https://index.ros.org/p/nav2_msgs/github-ros-planning-navigation2/#jazzy)
 * [ros-jazzy-nav2-util](https://index.ros.org/p/nav2_util/github-ros-planning-navigation2/#jazzy)
-* ros-jazzy-ros-gz-sim
+* [ros-jazzy-ros-gz-sim](https://index.ros.org/p/ros_gz_sim/#jazzy)
