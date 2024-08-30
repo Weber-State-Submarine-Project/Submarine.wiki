@@ -13,12 +13,13 @@
 - [Sonar](Sonar.md)
 - [Speed Sensor](SpeedSensor.md)
 - [Motor](Motor.md)
+- [Orientation Sensor](HW_Orientation_Sensor.md)
 
 ## Software
 - [Simulation](Simulation.md)
 - [Servo_Controller](Servo.md)
 - [Behavior Tree](Behavior-Tree.md)
-- [Orientation Sensor](Orientation_Sensor.md)
+- [Orientation Sensor](SW_Orientation_Sensor.md)
 
 ## Testing
 - [Test Plan](TestPlan.md)
