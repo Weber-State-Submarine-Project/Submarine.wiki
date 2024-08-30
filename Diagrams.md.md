@@ -7,5 +7,5 @@
 ## Software Diagram
 
 ## Behavior Tree Diagram
-[behaviorTree](https://github.com/user-attachments/files/16821301/behaviorTree.pdf)
+![behaviorTree-1](https://github.com/user-attachments/assets/dd9091ba-7276-4693-bd23-6b6234e2d817)
 
