@@ -18,6 +18,7 @@
 - [Simulation](Simulation.md)
 - [Servo_Controller](Servo.md)
 - [Behavior Tree](Behavior-Tree.md)
+- [Orientation Sensor](Orientation_Sensor.md)
 
 ## Testing
 - [Test Plan](TestPlan.md)
