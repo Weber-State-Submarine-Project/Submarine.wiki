@@ -1,6 +1,8 @@
 ## Home
 - [Project Introduction](ProjectIntroduction.md)
 - [Deliverables](Deliverables.md)
+- [Diagrams](Diagrams.md)
+- [PINOUT](Pinout.md)
 
 ## Installation/Dependencies
 - [Setting up Pi](SettingUpPi.md)
