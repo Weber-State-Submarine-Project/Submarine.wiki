@@ -17,7 +17,7 @@ This code is built on Ros2 Jazzy
 * [ros-jazzy-octomap-msgs](https://index.ros.org/p/octomap_msgs/github-octomap-octomap_msgs/#jazzy)
 * [liboctomap-dev](https://packages.debian.org/buster/liboctomap-dev)
 * [libzmq3-dev](https://packages.debian.org/buster/libzmq3-dev)
-* [libpcl-dev]()
+* [libpcl-dev](https://packages.debian.org/buster/libpcl-dev)
 * [ros-jazzy-nav2-msgs](https://index.ros.org/p/nav2_msgs/github-ros-planning-navigation2/#jazzy)
 * [ros-jazzy-nav2-util](https://index.ros.org/p/nav2_util/github-ros-planning-navigation2/#jazzy)
 * [ros-jazzy-ros-gz-sim](https://index.ros.org/p/ros_gz_sim/#jazzy)
