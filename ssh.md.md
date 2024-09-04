@@ -55,7 +55,18 @@ You should now be able to SSH using openssh-server:
 ssh -p <# from step 4> <username of account on device>@<ip of device>
 ```
 
-# Connecting to Pi
+# Connecting to Pi (Pi's Location - Weber)
+
+Steps:
+1. Ensure connected to either school wifi or VPN
+2. Open Terminal
+3. Enter the following command
+   ```bash
+   ssh submarine@submarine.users.weber.edu
+   ```
+4. Confirm if its your first time, otherwise, enter the password of the pi
+
+# Connecting to Pi (Pi's Location - Ryan's)
 
 Steps:
 1. Open a Terminal
