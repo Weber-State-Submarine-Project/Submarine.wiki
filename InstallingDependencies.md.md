@@ -9,7 +9,7 @@ sudo pip install adafruit-circuitpython-bno08x
 pip install Adafruit-Blinka
 ```
 
-### Servo Node Library
+### Speed Controller Node Library
 ```
 pip install RPi.GPIO
 ```
