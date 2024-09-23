@@ -15,3 +15,5 @@ Note that in the dfrobot documentation the Arduino wiring diagram/code is correc
 
 [UART Communication and Distance Calculaion](https://github.com/Weber-State-Submarine-Project/Submarine/blob/master/src/ros_pkg/sonars/sonars/sonar_node.py)
 
+## Sonar Mount
+![sonar_mount](https://github.com/user-attachments/assets/7454f793-f45c-46f6-ae12-3c394656287e)
