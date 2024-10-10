@@ -1,4 +1,5 @@
 ## Overview
+![Overview_Pinout_V1 0 drawio](https://github.com/user-attachments/assets/e2f48157-261c-45d2-8a7e-509e957f80d5)
 
 ## ESC (PWM to Motors / I2C to Pi5)
 ![ESC_Pinout_V1 1 drawio](https://github.com/user-attachments/assets/d861f1e3-fc36-4122-99a1-e7fa7b56b7b0)
@@ -11,5 +12,4 @@
 
 
 ## Adafruit Orientation Sensor (I2C)
-![BNO085](https://github.com/user-attachments/assets/8b85f61f-a58b-4c0c-a198-f99fad3e8969)
-
+![Orientation_Pinout_V2 0 drawio](https://github.com/user-attachments/assets/da7ae79d-92cb-4520-a05a-de3a8f891ac8)
