@@ -1,5 +1,5 @@
 ## Hardware Diagram
-![HardwareDiagram_V2 0 drawio](https://github.com/user-attachments/assets/f47d1781-4172-4ecb-a7d3-d2d4df9bdff0)
+![Hardware_Diagram_V2 1 drawio](https://github.com/user-attachments/assets/29de0a63-ec7a-4792-9ad9-873fc3a8e73b)
 
 ## Hardware Layout
 ![HardwareLayout_v2 0 drawio](https://github.com/user-attachments/assets/45f1f870-002f-4e09-9251-a83ceb3ba54e)
