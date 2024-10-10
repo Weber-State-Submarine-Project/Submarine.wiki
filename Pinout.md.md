@@ -1,6 +1,7 @@
 ## Overview
 
-## Motor Speed Controller (PWM)
+## ESC (PWM to Motors / I2C to Pi5)
+![ESC_Pinout_V1 0 drawio](https://github.com/user-attachments/assets/2c934a01-cd32-4d6a-8ee0-93b73342159a)
 
 ## Sonar Sensors (UART)
 
