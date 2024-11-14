@@ -1,3 +1,5 @@
+Note: Please be aware the original project was to design an implement a submarine to create a 3D map of a pool. Due to difficulty and issues, the project was shifted to an Autonomous Pool Mapping Boat since we can achieve our deliverables from the surface of the water.
+
 # Project Purpose
 
 The primary objective of our project is to retrofit a submarine model with a Raspberry Pi 5 and sonar sensors. Through this modification, our aim is to develop an autonomous underwater submarine capable of mapping a pool environment in three dimensions and navigating through it without human intervention. We seek to demonstrate the feasibility of autonomous underwater exploration and pave the way for future advancements in this field.
