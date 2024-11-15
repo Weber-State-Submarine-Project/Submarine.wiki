@@ -1,4 +1,28 @@
-### R&R Trumpeter Conversion Kit 
+# R&R Trumpeter Conversion Kit (Outdated)
+
+The original project plan aimed to modify a submarine kit to create a 3D map of a pool, detect cracks, and clean the pool. However, after the **Project Management presentation**, faculty feedback determined that the project scope was too ambitious to complete within the given timeline. As a result, the deliverables for cleaning the pool and crack detection were removed.
+
+---
+
+## Evolution of the Project
+
+1. **Initial Scope Adjustment**:
+   - After faculty feedback, the project focus shifted solely to mapping the pool, discarding the cleaning and crack detection objectives.
+   - This revised scope was carried into **Senior Project 1**.
+
+2. **PDR (Preliminary Design Review)**:
+   - During the PDR phase, the project was further simplified due to its remaining complexity.
+   - It was determined that mapping could be accomplished without requiring the submarine to operate underwater, leading to the decision to move the project to the surface.
+
+---
+
+## Final Pivot
+
+The project evolved into the **Autonomous Pool Mapper Boat**, a surface-level autonomous vehicle capable of mapping a pool in 3D. This pivot allowed for a more focused and achievable objective while still addressing the core goal of mapping confined water environments.
+
+---
+
+This section highlights the evolution of the project, documenting the challenges and decisions that led to the final, refined objective.
 
 
 # Servo Controller (Outdated)
