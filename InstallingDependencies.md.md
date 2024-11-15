@@ -1,11 +1,12 @@
+### ESC Motors Libraries
+```
+pip install adafruit-circuitpython-servokit
+```
+
 ### Orientation Node Libraries
 ```
 pip install RPi.GPIO
-```
-```
 sudo pip install adafruit-circuitpython-bno08x
-```
-```
 pip install Adafruit-Blinka
 ```
 
