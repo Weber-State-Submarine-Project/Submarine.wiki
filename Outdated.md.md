@@ -154,4 +154,4 @@ This section documents the challenges encountered with the Maxbotix sonar sensor
 
 
 
-### Positioning via Front Sonar (Software)
+# Positioning via Front Sonar (Software)
