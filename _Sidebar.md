@@ -13,7 +13,7 @@
 
 ## Hardware
 - [Components](Components.md)
-- [Electronics Case](ElectronicCase.md)
+- [Electronics Case & Waterproofing](ElectronicCase.md)
 - [Sonar](Sonar.md)
 - [Speed Sensor](SpeedSensor.md)
 - [ESC Motors](Motor.md)
