@@ -80,7 +80,7 @@ Connect USB devices in the following order:
    ros2 launch ros2_sub sub_launch.py
    ```
 
-11 **System Initialization**
+11. **System Initialization**
    Wait a few seconds to ensure all systems initialize properly.
 
 12. **Start Mapping**
