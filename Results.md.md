@@ -10,6 +10,20 @@
 ![3D_top_view_2024-11-13 11-42-36](https://github.com/user-attachments/assets/650123e6-f117-4f5b-9e85-9e3f42a83c68)
 
 ### Percent Error & Accuracy Table
+## Weber's Pool Data Analysis
+
+| **Measurement**           | **Real Value (m)** | **Measured Value (m)** | **Percent Error (%)** | **Accuracy (%)** |
+|---------------------------|--------------------|-------------------------|------------------------|------------------|
+| **Total Length**          | 22.6              | 21                     | 7.08%                 | 92.92%           |
+| **Total Width**           | 10.7              | 10.8                   | 0.93%                 | 99.07%           |
+| **Depth (Length = 3m)**   | 1.4               | 1.6                    | 14.29%                | 85.71%           |
+| **Depth (Length = 9m)**   | 1.8               | 1.95                   | 8.33%                 | 91.67%           |
+| **Depth (Length = 18m)**  | 2.4               | 2.6                    | 8.33%                 | 91.67%           |
+
+### Summary
+
+- **Total Percent Error**: 7.79%
+- **Total Accuracy**: 92.21%
 
 
 ### Roy Complex Pool
