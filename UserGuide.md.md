@@ -78,6 +78,7 @@ Connect USB devices in the following order:
    Start the ROS 2 launch file using:
    ```bash
    ros2 launch ros2_sub sub_launch.py
+   ```
 
 11 **System Initialization**
    Wait a few seconds to ensure all systems initialize properly.
