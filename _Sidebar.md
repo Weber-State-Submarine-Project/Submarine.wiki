@@ -3,6 +3,7 @@
 - [Deliverables](Deliverables.md)
 - [Diagrams](Diagrams.md)
 - [PINOUT](Pinout.md)
+- [UserGuide](UserGuide.md)
 - [Results](Results.md)
 
 ## Installation/Dependencies
