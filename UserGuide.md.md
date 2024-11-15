@@ -87,5 +87,6 @@ Connect USB devices in the following order:
    Wait for the user to initiate the mapping process via the Foxglove website.
 
 
+### Finally
 Simply press the "Start" button in foxglove and monitor the boat and foxglove.
 
