@@ -69,7 +69,36 @@ This page preserves the attempt to integrate the Garmin speed sensor while docum
 
 
 
-### Speed Sensor via Acceleration (Software)
-Our orientation Sensor BNO085x also provided acceleration. Because of this we thought we could use it for robot localization. However when we tried to implement it, there was a lot of noise when we were not moving at all. This lead the boat to think it traveled far when it stayed in place. We tried to calibrate the sensor so that it would give more precise data, however we couldn't get it to calibrate following their instructions. Because of this we decided to discard the idea of using the Acceleration for robot localization. However I do believe if we incorporate a Low Pass Filter or even a Noise Filter there is a chance we could get this to work with further time.
+# Speed Sensor via Acceleration (Outdated)
+
+The BNO085 orientation sensor, in addition to providing orientation data, also offered acceleration data. This led to the idea of utilizing it for robot localization by calculating velocity and distance traveled. However, despite initial attempts, this approach faced significant challenges.
+
+---
+
+## Why It Didn't Work
+
+Several issues were encountered during implementation:
+- **Noise in Data**: The acceleration data showed significant noise even when the boat was stationary, causing the system to incorrectly estimate movement.
+- **Calibration Challenges**: Attempts to calibrate the sensor for improved accuracy were unsuccessful, as the calibration process could not be completed following the provided instructions.
+- **False Localization**: The noisy data resulted in the boat "believing" it had traveled when it remained stationary, rendering the data unreliable for localization purposes.
+
+---
+
+## Lessons Learned
+
+While the approach was ultimately discarded, the experience provided valuable insights:
+- **Noise Filtering**: Implementing techniques such as a low-pass filter or a noise filter could potentially improve the reliability of the acceleration data.
+- **Sensor Calibration**: Proper sensor calibration is crucial for ensuring data accuracy and system reliability.
+
+---
+
+## Future Potential
+
+Although the use of acceleration data for localization was not successful in this project, further experimentation with noise reduction techniques and calibration could make this approach viable. Future work could revisit this concept with more time to refine the implementation.
+
+---
+
+This page documents the attempt to utilize acceleration data for robot localization and the reasons for its failure, preserving the knowledge for future consideration.
+
 
 ### Positioning via Front Sonar (Software)
