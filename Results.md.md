@@ -1,12 +1,12 @@
-### Weber State University Pool (November 13, 2024)
+# Weber State University Pool (November 13, 2024)
 
-# Video of Navigation
+### Video of Navigation
 
-# Video of Foxglove
+### Video of Foxglove
 
-# Images of 3D Map Created
+### Images of 3D Map Created
 
-# Percent Error & Accuracy Table
+### Percent Error & Accuracy Table
 
 
 ### Roy Complex Pool
