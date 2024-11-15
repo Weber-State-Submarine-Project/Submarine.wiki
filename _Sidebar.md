@@ -29,5 +29,6 @@
 
 
 ## Resources
+- [OUR/Demo Day Poster](Poster.md)
 - [SSH](ssh.md)
 - [Data Sheets](DataSheets.md)
