@@ -8,7 +8,7 @@ This guide outlines the steps to set up and operate the autonomous pool mapping 
 
 ### Prerequisites
 1. Ensure that:
-   - The Raspberry Pi and laptop are fully charged or powered.
+   - The Lipo batteries and laptop are fully charged or powered.
    - Both devices are connected to the same Wi-Fi network.
 
 2. Have the following components ready:
@@ -51,7 +51,7 @@ Follow these steps to set up the boat for operation:
 5. **SSH into Raspberry Pi**:  
    Open a terminal on the laptop and connect to the Raspberry Pi using:
    ```bash
-   ssh <username>@<ip_of_pi>
+   ssh submarine@<ip_of_pi>
 
 6. **Navigate to Workspace**:  
    Change to the project workspace directory:
