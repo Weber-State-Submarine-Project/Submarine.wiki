@@ -31,4 +31,13 @@
 | **Total Accuracy**      | 92.21%    |
 
 
-# Roy Complex Pool
+# Roy Complex Pool (November 8, 2024)
+
+### Video of Navigation
+
+### Foxglove Video
+Was not obtained
+
+### Images of 3D Map Created (Roy Complex)
+![roy_3D_side_view_2024-11-08 20-25-19](https://github.com/user-attachments/assets/29a43cec-78c1-4e52-8f74-29bc0fcd7ec1)
+![roy_3D_top_view_2024-11-08 20-20-38](https://github.com/user-attachments/assets/2660255b-08e2-4f41-9662-3a9ec2102a1d)
