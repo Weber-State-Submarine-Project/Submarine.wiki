@@ -12,11 +12,10 @@
 
 ## Hardware
 - [Components](Components.md)
-- [R&R Trumpeter Conversion Kit Components](R&R_Trumpeter_Components.md)
 - [Electronics Case](ElectronicCase.md)
 - [Sonar](Sonar.md)
 - [Speed Sensor](SpeedSensor.md)
-- [Motor](Motor.md)
+- [ESC Motors](Motor.md)
 - [Orientation Sensor](HW_Orientation_Sensor.md)
 
 ## Software
@@ -33,3 +32,4 @@
 - [OUR/Demo Day Poster](Poster.md)
 - [SSH](ssh.md)
 - [Data Sheets](DataSheets.md)
+- [Outdated/Failed Concepts](Outdated.md) 
