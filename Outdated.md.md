@@ -124,6 +124,28 @@ Although the use of acceleration data for localization was not successful in thi
 ---
 
 This page documents the attempt to utilize acceleration data for robot localization and the reasons for its failure, preserving the knowledge for future consideration.
+# Maxbotix Sonar Sensor (Outdated)
+
+The Maxbotix sonar sensors were originally selected for use on the submarine to provide distance measurements. However, during the **Preliminary Design Review (PDR)**, it was discovered that these sensors were designed for air, not water, making them unsuitable for the intended underwater environment.
+
+---
+
+## Why It Didn't Work
+
+- **Environmental Compatibility**: The Maxbotix sonar sensors are optimized for air and do not natively function underwater.
+- **Missed Information**: Although Maxbotix provides an article discussing potential methods for using their sonars underwater ([see here](https://maxbotix.com/blogs/blog/underwater-ranging?_pos=1&_sid=87cc880b4&_ss=r)), this information was not discovered until after the PDR presentation.
+- **Uncertain Performance**: Even with the guidance provided in the article, there was no guarantee the sensors would perform reliably underwater.
+
+---
+
+## Lessons Learned
+
+This experience highlighted the importance of thoroughly verifying component specifications and their compatibility with the project’s operating environment early in the design process. It also emphasized the value of exploring all available documentation for hardware before finalizing decisions.
+
+---
+
+This section documents the challenges encountered with the Maxbotix sonar sensors and explains why they were ultimately not viable for the project.
+
 
 
 ### Positioning via Front Sonar (Software)
