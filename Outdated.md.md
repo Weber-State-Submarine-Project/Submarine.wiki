@@ -124,9 +124,15 @@ Although the use of acceleration data for localization was not successful in thi
 ---
 
 This page documents the attempt to utilize acceleration data for robot localization and the reasons for its failure, preserving the knowledge for future consideration.
+
 # Maxbotix Sonar Sensor (Outdated)
 
 The Maxbotix sonar sensors were originally selected for use on the submarine to provide distance measurements. However, during the **Preliminary Design Review (PDR)**, it was discovered that these sensors were designed for air, not water, making them unsuitable for the intended underwater environment.
+
+![126_underwaterSensor_01](https://github.com/user-attachments/assets/7ab9e15e-a5df-4af9-a45f-ffc0e204ba5d)
+
+
+![maxbotix](https://github.com/user-attachments/assets/074d1df0-d526-4245-9d5c-84c24d22ef13)
 
 ---
 
