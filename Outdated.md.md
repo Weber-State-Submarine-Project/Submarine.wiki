@@ -2,6 +2,7 @@
 
 The original project plan aimed to modify a submarine kit to create a 3D map of a pool, detect cracks, and clean the pool. However, after the **Project Management presentation**, faculty feedback determined that the project scope was too ambitious to complete within the given timeline. As a result, the deliverables for cleaning the pool and crack detection were removed.
 
+![submarine](https://github.com/user-attachments/assets/4cc3ca2e-3ecd-40e8-a97a-f69dace253c0)
 ---
 
 ## Evolution of the Project
