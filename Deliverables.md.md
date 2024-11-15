@@ -1,15 +1,22 @@
-# Autonomous Mapping
-* 3D Map
-* Sub maintains a distance of 1-3 meters from side walls during mapping 
-* Mapping is completed at the surface
-* Sub must be initially positioned with a wall 1-3 meters to the left and have open space in front.
-* Transmits messages and map to user app via wifi.
-* Only maps accurately for rectangular shaped pools.
-* Only maps the pool dimensions, no other objects, ex. floating objects in the pool, ladders, stairs etc.
+## Deliverables
 
-# User App
-* Displays the received pool map upon completion.
-* Includes a Start/Stop button to start the sub’s navigation.
-* Route completion notification
-* User stop notifications
+### Autonomous Mapping
 
+| **Deliverable**             | **Description**                                                                 |
+|------------------------------|---------------------------------------------------------------------------------|
+| **3D Mapping**              | Generates a map of the pool floor and walls.                          |
+| **Wall Proximity Control**  | Maintains .5-3 meters from the side walls during mapping.                       |
+| **Surface-Level Mapping**   | Operates at the water surface to complete the mapping process.                 |
+| **Initial Positioning**     | Requires the sub to start near a wall (.5-3 meters) and open space in front.                 |
+| **Wireless Communication**  | Transmits data and messages via Wi-Fi to the user app (Foxglove).                        |
+| **Rectangular Pools Only**  | Optimized for rectangular-shaped pools.                                        |
+| **Excludes Objects**        | Does not include floating objects, ladders, or stairs in the map.              |
+
+### User Application (Fox Glove)
+
+| **Deliverable**             | **Description**                                                                 |
+|------------------------------|---------------------------------------------------------------------------------|
+| **Map Visualization**       | Displays the completed pool map.                                               |
+| **Start/Stop Controls**     | Includes a button to start/stop the navigation.                                |
+| **Completion Notification** | Alerts the user when mapping is complete.                                      |
+| **Interruption Alerts**     | Sends notifications for manual stops during the mapping process.               |
