@@ -5,7 +5,6 @@
 | **Deliverable**             | **Description**                                                                 |
 |------------------------------|---------------------------------------------------------------------------------|
 | **3D Mapping**              | Generates a map of the pool floor and walls.                          |
-| **Wall Proximity Control**  | Maintains .5-3 meters from the side walls during mapping.                       |
 | **Surface-Level Mapping**   | Operates at the water surface to complete the mapping process.                 |
 | **Initial Positioning**     | Requires the sub to start near a wall (.5-3 meters) and open space in front.                 |
 | **Wireless Communication**  | Transmits data and messages via Wi-Fi to the user app (Foxglove).                        |
