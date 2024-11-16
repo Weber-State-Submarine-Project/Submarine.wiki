@@ -11,7 +11,7 @@
 | **Rectangular Pools Only**  | Optimized for rectangular-shaped pools.                                        |
 | **Excludes Objects**        | Does not include floating objects, ladders, or stairs in the map.              |
 
-### User Application (Fox Glove)
+### User Application (Foxglove)
 
 | **Deliverable**             | **Description**                                                                 |
 |------------------------------|---------------------------------------------------------------------------------|
