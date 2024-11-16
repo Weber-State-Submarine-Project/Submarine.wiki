@@ -71,7 +71,7 @@ Connect USB devices in the following order:
 
 9. **Prepare the Boat**
 - Ensure the lid is securely shut.  
-- Place the boat in the water **0.5 to 3 meters from a wall**, facing either the deep or shallow end.  
+- Place the boat in the water **0.5 to 2 meters from a wall**, facing either the deep or shallow end.  
 - Align the boat so it is **parallel with the wall**.  
 
 10. Launch the Project from the laptop
