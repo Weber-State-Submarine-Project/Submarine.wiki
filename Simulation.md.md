@@ -1,5 +1,5 @@
 ## 2D Mapping ##
-(https://github.com/user-attachments/assets/dda83cdf-6084-489c-a98b-74179d0ab008)
+[](https://github.com/user-attachments/assets/dda83cdf-6084-489c-a98b-74179d0ab008)
 
 ## 3D Map ##
 https://drive.google.com/file/d/1YoGniAtgiEcdVymTGA9HP04Mw-61bvzU/view?usp=drive_link
