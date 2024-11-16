@@ -15,7 +15,6 @@
 - [Components](Components.md)
 - [Electronics Case & Waterproofing](ElectronicCase.md)
 - [Sonar](Sonar.md)
-- [Speed Sensor](SpeedSensor.md)
 - [ESC Motors](Motor.md)
 - [Orientation Sensor](HW_Orientation_Sensor.md)
 
