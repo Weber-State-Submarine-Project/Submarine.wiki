@@ -1,4 +1,4 @@
-# Software Implementation for Orientation Package
+# Introduction
 
 This section documents the software implementation of the Orientation package, which is responsible for converting custom orientation data into standard ROS 2 IMU messages.
 
