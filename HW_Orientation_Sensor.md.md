@@ -1,2 +1,51 @@
-# PINOUT Diagram
+# Orientation Sensor Hardware Documentation
+
+This section discusses the hardware implementation of the orientation sensor used for robot localization and boat turning.
+
+---
+
+## Adafruit BNO085 Orientation Sensor
+
+The BNO085 was selected for its versatility and features. It is used in this project for three primary functions:  
+1. Robot localization utilizing the gyroscope.  
+2. Performing precise turns.  
+3. Readjusting to the wall based on orientation feedback.  
+
+The device supports multiple communication protocols; I2C was chosen for its simplicity and ease of implementation. The BNO085 provides the following capabilities:  
+- **Acceleration Vector / Accelerometer**: Measures three axes of acceleration (gravity + linear motion) in m/s².  
+- **Angular Velocity Vector / Gyroscope**: Measures three axes of rotation speed in rad/s.  
+- **Magnetic Field Strength Vector / Magnetometer**: Measures three axes of magnetic field sensing in microteslas (uT).  
+- **Linear Acceleration Vector**: Measures linear acceleration (acceleration minus gravity) in m/s².  
+- **Gravity Vector**: Measures gravitational acceleration (minus any movement) in m/s².  
+- **Absolute Orientation / Rotation Vector**: Outputs a four-point quaternion for accurate orientation data manipulation.  
+
+This project focuses primarily on the gyroscope for turning and stabilization. Attempts to utilize the accelerometer for robot localization were unsuccessful. For further details, refer to the [Outdated/Failed Concepts](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Outdated.md) section.
+
+![orientation](https://github.com/user-attachments/assets/40c2936d-63b7-485a-8974-3743522298f1)
+
+---
+
+### Specifications
+
+| **Feature**           | **Specification**                                                                          |
+|-----------------------|--------------------------------------------------------------------------------------------|
+| **Sensor Integration**| Triaxial 12-bit accelerometer (±8g), Triaxial 16-bit gyroscope (±2000 dps), Triaxial geomagnetic sensor |
+| **Microcontroller**   | 32-bit ARM® Cortex™-M0+ running CEVA's SH-2 firmware                                       |
+| **Package**           | 28-pin LGA, 5.2mm x 3.8mm x 1.1mm                                                          |
+| **Interfaces**        | I2C, SPI, UART                                                                             |
+| **Operating Voltage** | 1.7V to 3.6V                                                                               |
+| **Operating Temperature** | -40°C to +85°C                                                                         |
+| **Features**          | - MotionEngine™ 9-Axis and 6-Axis Sensor Fusion                                            |
+|                       | - Dynamic calibration for temperature and aging effects                                    |
+|                       | - "Always-on" features: step counter, stability detector, tap detector                     |
+|                       | - Activity classification: walking, running, standing, in-vehicle, on-bike                |
+|                       | - Intelligent power management                                                             |
+|                       | - Support for external environmental sensors via secondary I2C interface                  |
+
+---
+
+### PINOUT Diagram
+
+Below is the pinout diagram for the BNO085 orientation sensor:
+
 ![BNO085](https://github.com/user-attachments/assets/5866b19c-0f4e-42cb-b916-0b6bc21c92c8)
