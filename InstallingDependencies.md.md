@@ -15,7 +15,6 @@ pip3 install Adafruit-Blinka
 pip3 install brping
 pip3 install numpy
 pip3 install pyserial
-
 ```
 
 ### Speed Controller Node Library (OUTDATED)
