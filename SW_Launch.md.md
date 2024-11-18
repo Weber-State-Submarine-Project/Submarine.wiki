@@ -1,4 +1,4 @@
-# ROS 2 Launch File Documentation
+# Introduction
 
 This section documents the ROS 2 launch file used to initialize and manage the nodes for the autonomous boat system. The launch file ensures that all required nodes and components are launched in a coordinated manner.
 
