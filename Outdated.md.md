@@ -65,6 +65,10 @@ This wiki page retains the important information about the servo controller whil
 
 The Garmin speed sensor was originally intended to measure velocity to enhance robot localization. The sensor outputs analog data, which posed a challenge since the Raspberry Pi only has digital ports. To address this, an Arduino Nano was utilized as an analog-to-digital converter (ADC) to facilitate communication with the Raspberry Pi. A custom ROS package was developed to publish velocity data to the `Odom` topic, integrating it into the localization pipeline.
 
+![Garmin Speed Sensor](https://github.com/user-attachments/assets/e5518d96-dd86-4326-9141-0ec9c3deaa33)
+
+The image above shows the Garmin speed sensor that was integrated into the system but ultimately not utilized.
+
 ---
 
 ## Why It Didn't Work
@@ -79,14 +83,6 @@ Despite the functional integration of the speed sensor and Arduino, the project 
 ## Lessons Learned
 
 This experience highlighted the importance of matching sensor capabilities to the vehicle’s operating conditions. While the Garmin speed sensor was technically functional, its design and physical requirements made it unsuitable for the boat's slow speeds.
-
----
-
-## Image
-
-![Garmin Speed Sensor](https://github.com/user-attachments/assets/e5518d96-dd86-4326-9141-0ec9c3deaa33)
-
-The image above shows the Garmin speed sensor that was integrated into the system but ultimately not utilized.
 
 ---
 
