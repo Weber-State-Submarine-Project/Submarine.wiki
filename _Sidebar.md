@@ -13,6 +13,7 @@
 
 ## Hardware
 - [Components](Components.md)
+- [Boat Construction](Build_A_Boat.md)
 - [Electronics Case & Waterproofing](ElectronicCase.md)
 - [Sonar](Sonar.md)
 - [ESC Motors](Motor.md)
