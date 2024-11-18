@@ -57,6 +57,8 @@ Attempts to utilize hardware PWM on the Raspberry Pi 5 were also unsuccessful du
 
 A hardware PWM hat was introduced to resolve the PWM signal issues. By connecting the PWM hat to the Raspberry Pi, it became possible to generate accurate signals required to arm and control the ESC motors.
 
+![Screenshot 2024-11-18 at 14-07-53 Amazon com MakerFocus PWM Servo Motor Driver IIC Module 16 Channel PWM Outputs 12 Bit Resolution I2C Compatible with Raspberry Pi 4 3B 3B Zero_Zero W_Zero WH and Jetson Nano Electronics](https://github.com/user-attachments/assets/12031fb0-25dd-4fc9-9f84-dd72583b7c79)
+
 ---
 
 ## Under-Volting the Motors
