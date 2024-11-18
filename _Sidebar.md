@@ -15,13 +15,15 @@
 - [Components](Components.md)
 - [Boat Construction](Build_A_Boat.md)
 - [Electronics Case & Waterproofing](ElectronicCase.md)
-- [Sonar](Sonar.md)
+- [Sonars](Sonar.md)
 - [ESC Motors](Motor.md)
 - [Orientation Sensor](HW_Orientation_Sensor.md)
 
 ## Software
 - [Simulation](Simulation.md)
 - [Behavior Tree](Behavior-Tree.md)
+- [Sonars](SW_Sonar_Sensor.md)
+- [ESC Motors](SW_ESC_Motors.md)
 - [Orientation Sensor](SW_Orientation_Sensor.md)
 
 ## Testing
