@@ -1,7 +1,12 @@
-## Motor Mount
-![motor_mount](https://github.com/user-attachments/assets/f3360c8f-7b31-441f-9690-0e5d59ca26a7)
+# Introduction
+
+This section will discuss the hardware implementation of the ESC motor controllers along with their connections and trickyness
+
+---
 
 ## TD1.2E 12V Underwater Thruster
+
+---
 
 ### Key Specifications
 
@@ -20,3 +25,26 @@
 - **Cable Length**: 50cm
 - **Working Depth**: 100m
 - **Working Environment**: Suitable for fresh water and sea water
+
+---
+
+### How ESC Motors Work
+
+---
+
+### Difficulty of PWM
+
+---
+
+### Implementation of PWM Hat
+
+---
+
+### Under Volting the Motors
+
+---
+
+## Motor Mount
+![motor_mount](https://github.com/user-attachments/assets/f3360c8f-7b31-441f-9690-0e5d59ca26a7)
+
+---
