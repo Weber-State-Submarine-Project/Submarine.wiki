@@ -28,11 +28,11 @@ Follow these steps to set up Foxglove for monitoring and controlling the boat:
    ```plaintext
    ws://<ip_of_pi>:8765
 
+---
+
 # Boat Setup
 
 Follow these steps to set up the boat for operation:
-
----
 
 ## Steps
 
@@ -86,6 +86,7 @@ Connect USB devices in the following order:
 12. **Start Mapping**
    Wait for the user to initiate the mapping process via the Foxglove website.
 
+---
 
 ### Finally
 Simply press the "Start" button in foxglove and monitor the boat and foxglove.
