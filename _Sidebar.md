@@ -25,6 +25,7 @@
 - [Sonars](SW_Sonar_Sensor.md)
 - [ESC Motors](SW_ESC_Motors.md)
 - [Orientation Sensor](SW_Orientation_Sensor.md)
+- [Launching Everything](SW_Launch.md)
 
 ## Testing
 - [Test Plan](TestPlan.md)
