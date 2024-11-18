@@ -1,4 +1,4 @@
-Note: Please be aware the original project was to design an implement a submarine to create a 3D map of a pool. Due to difficulty and issues, the project was shifted to an Autonomous Pool Mapping Boat since we can achieve our deliverables from the surface of the water.
+Note: Please be aware the original project was to design an implement a submarine to create a 3D map of a pool. Due to difficulty and issues, the project was shifted to an Autonomous Pool Mapping Boat since we can achieve our deliverables from the surface of the water. This resulting to a lot of repos being called "submarine" and changes to this could lead to damages of our repos
 
 # Project Purpose
 
