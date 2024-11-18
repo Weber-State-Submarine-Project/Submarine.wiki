@@ -2,12 +2,18 @@
 
 ### Video of Navigation
 
+---
+
 ### Video of Foxglove
+
+---
 
 ### Images of 3D Map Created (Swenson's Pool)
 ![3D_front_view_2024-11-13 11-42-58](https://github.com/user-attachments/assets/6701c337-00f5-45c4-909e-2fa0a05fe54c)
 ![3D_side_view_2024-11-13 11-41-46](https://github.com/user-attachments/assets/c523c906-aaa2-4939-a7d4-8a931de6806a)
 ![3D_top_view_2024-11-13 11-42-36](https://github.com/user-attachments/assets/650123e6-f117-4f5b-9e85-9e3f42a83c68)
+
+---
 
 ### Weber's Pool Data Analysis
 
@@ -30,14 +36,21 @@
 | **Total Percent Error** | 7.79%     |
 | **Total Accuracy**      | 92.21%    |
 
+---
 
 # Roy Complex Pool (November 8, 2024)
 
 ### Video of Navigation
 
+---
+
 ### Foxglove Video
 Was not obtained
+
+---
 
 ### Images of 3D Map Created (Roy Complex)
 ![roy_3D_side_view_2024-11-08 20-25-19](https://github.com/user-attachments/assets/29a43cec-78c1-4e52-8f74-29bc0fcd7ec1)
 ![roy_3D_top_view_2024-11-08 20-20-38](https://github.com/user-attachments/assets/2660255b-08e2-4f41-9662-3a9ec2102a1d)
+
+---
