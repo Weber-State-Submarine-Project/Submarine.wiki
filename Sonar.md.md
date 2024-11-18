@@ -1,12 +1,12 @@
+# Hardware Sonars Documentation
 
-# Introduction
-This section discusses the hardware implementation of the sonar sensors.
+This section documents the hardware implementation of the sonar sensors used in the autonomous boat project.
 
 ---
 
 ## IP68 Sonars
 
-We decided to use the DFRobotics IP68 Waterproof Sonars as our down and left sonars. This is mostly due to budget. We simply did not have enough budget to purchase only Ping2 Sonars. These sonars measure up to 6m underwater and communicates over UART. There are some weird issues with this sonar though. It seems that the signal it receives must be strong enough for it to decide if its a valid distance reading. This seems to cause it to only read values of surfaces it is parralel with. Due to this it had issues going down to deeper depths of the pool. However due to how sonar signals bounces, along the way up to shallow water, it would actual receive distances due to how strong the signal is.
+The DFRobotics IP68 Waterproof Sonars were selected as the down and left-facing sonars due to budget constraints. These sonars measure up to 6 meters underwater and communicate via UART. However, some limitations were observed during usage. The sonar relies on receiving a sufficiently strong signal to determine valid distance readings, which caused it to only detect surfaces it was parallel to. This behavior led to difficulties in detecting deeper depths of the pool. On the ascent to shallower water, the sonar performed better due to stronger signal reflections.
 
 ![IP68](https://github.com/user-attachments/assets/9f8b6ff6-1f55-468e-93a9-266cfddbb99f)
 
@@ -33,34 +33,32 @@ We decided to use the DFRobotics IP68 Waterproof Sonars as our down and left son
 | Storage Temperature         | -25~80°C                                |
 | Storage Humidity            | 65%–90% RH (non-condensing)             |
 
-
 ---
 
-### IP68 Wiring Situation
+### IP68 Wiring Information
 
-Note that in the DFRobotics documentation the Arduino wiring diagram/code is correct but the board overview RX and TX are switched the wiring should actually be as follows:
+The DFRobotics documentation contains an error in the RX and TX pin labels in the board overview. The corrected wiring is as follows:
+
 | **Wire Color** | **Pin** | **Description**                       |
 |----------------|---------|---------------------------------------|
-| Red line       | VCC     | power supply input positive pole      |
-| Black line     | GND     | power ground wire                     |
+| Red line       | VCC     | Power supply input positive pole      |
+| Black line     | GND     | Power ground wire                     |
 | White line     | RX      | UART receiving data line              |
 | Yellow line    | TX      | UART transmitting data line           |
 
-
-
-[UART Communication and Distance Calculaion](https://github.com/Weber-State-Submarine-Project/Submarine/blob/master/src/ros_pkg/sonars/sonars/sonar_node.py)
+For additional implementation details, refer to the [UART Communication and Distance Calculation code](https://github.com/Weber-State-Submarine-Project/Submarine/blob/master/src/ros_pkg/sonars/sonars/sonar_node.py).
 
 ---
 
 ## Blue Robotics Ping2 Sonar
 
-We would prefer to use only Ping2 sonars but couldn't due to our budget. We however was able to purchase a single Ping2 Sonar. We are using this sonar as our front sonar. This is from a company called Blue Robotics that specializes in underwater explorations for underwater robotics. This sonar was discovered to be able to read data facing downwards the whole time when going shallow to deep end. We however could not use this as our depth sensor because we needed to use it facing forward for Robot Localization.
+The Blue Robotics Ping2 Sonar was chosen as the front-facing sonar. While using only Ping2 sonars was preferred, budget limitations restricted the purchase to a single unit. The Ping2 Sonar is well-suited for underwater robotics and exploration applications. It was observed that the Ping2 could reliably provide readings while facing downward during depth transitions from shallow to deep water. However, it was designated for front-facing usage to support robot localization, making it unsuitable for depth sensing in this configuration.
 
 ![ping2](https://github.com/user-attachments/assets/146b6434-4b37-4bc9-a4ce-abbea240a643)
 
 ---
 
-### Ping2 Sonar Specification
+### Ping2 Sonar Specifications
 
 | **Parameter**                 | **Value**                                |
 |-------------------------------|------------------------------------------|
@@ -101,14 +99,14 @@ We would prefer to use only Ping2 sonars but couldn't due to our budget. We howe
 | **Internals**                 |                                          |
 | Air Chamber O-Ring            | AS568-030, Buna-N, 70A                  |
 
-
 ¹ **Notes**:  
 - "Waterfall range" refers to the maximum detection range for object reflections in water, not directly measured values.
 
 ---
 
 ## Sonar Mount
-![sonar_mount](https://github.com/user-attachments/assets/7454f793-f45c-46f6-ae12-3c394656287e)
-Description: HAFB LaunchPad designed a sonar mount to attached our sonars to the boat
+
+![sonar_mount](https://github.com/user-attachments/assets/7454f793-f45c-46f6-ae12-3c394656287e)  
+**Description**: The sonar mount, designed by the HAFB LaunchPad team, securely attaches the sonar sensors to the boat, ensuring accurate positioning and stability.
 
 ---
