@@ -1,6 +1,6 @@
 # Setting Up Ubuntu 24.04 on Raspberry Pi 5
 
-Ubuntu 24.04, as of April 2024, is now supported on the Raspberry Pi 5. This version is required for ROS2 Humble to work. However, because of the newness of Ubuntu 24.04 on the Pi 5, some issues might arise. Below are the steps to set up the operating system.
+Ubuntu 24.04, as of April 2024, is now supported on the Raspberry Pi 5. This version is required for ROS2 Jazzy to work. Due to the Pi 5 not being able to go lower than Ubuntu 23.04 we are not able to use ROS2 Humble.
 
 ## Step 1: Download the Ubuntu 24.04 Image
 1. Visit the official [Ubuntu Raspberry Pi downloads page](https://ubuntu.com/download/raspberry-pi).
