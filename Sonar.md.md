@@ -1,4 +1,4 @@
-# Hardware Sonars Documentation
+# Introduction
 
 This section documents the hardware implementation of the sonar sensors used in the autonomous boat project.
 
