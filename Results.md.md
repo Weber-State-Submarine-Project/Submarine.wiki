@@ -1,6 +1,8 @@
 # Weber State University Pool (November 13, 2024)
 
 ### Video of Navigation
+[![YouTube Video](https://img.youtube.com/vi/ezg0shi5dPw/0.jpg)](https://www.youtube.com/watch?v=ezg0shi5dPw)
+
 [Youtube Link of Navigation](https://www.youtube.com/watch?v=ezg0shi5dPw)
 
 ---
