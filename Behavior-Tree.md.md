@@ -40,7 +40,7 @@ The main sequence handles the robot's navigation while ensuring the following be
 
 The behavior tree is designed to provide a clear and modular structure, making it easy to debug and extend. Below is the corresponding diagram:
 
-![behaviorTree.pdf](https://github.com/user-attachments/files/16117536/behaviorTree.pdf)
+[behaviorTree.pdf](https://github.com/user-attachments/files/16117536/behaviorTree.pdf)
 
 ---
 
