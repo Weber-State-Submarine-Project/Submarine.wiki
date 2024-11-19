@@ -43,7 +43,8 @@ pip install RPi.GPIO
 ---
 
 ### OctoMap Integration
-- [**octomap_server**]: ROS server for OctoMap.
+[**ros-jazzy-octomap**](https://index.ros.org/p/octomap/github-octomap-octomap/#jazzy): Ros Octomap integration
+- **octomap_server**: ROS server for OctoMap.
 - [**ros-jazzy-octomap-msgs**](https://index.ros.org/p/octomap_msgs/github-octomap-octomap_msgs/#jazzy): ROS message definitions for OctoMap.
 - [**liboctomap-dev**](https://packages.debian.org/buster/liboctomap-dev): OctoMap development libraries.
 
@@ -61,7 +62,9 @@ pip install RPi.GPIO
 
 ---
 
-### Other Core ROS Packages
+### Other ROS Packages
 - [**robot_state_publisher**](https://index.ros.org/p/robot_state_publisher/github-ros-robot_state_publisher/#jazzy): Publishes transforms from URDF to TF2.
-
+- [**generate-parameters**](https://index.ros.org/p/generate_parameter_library/github-PickNikRobotics-generate_parameter_library/#jazzy)
+- [**foxglove-bridge**](https://index.ros.org/p/foxglove_bridge/github-foxglove-ros-foxglove-bridge/#jazzy)
+- [**sdformat_urdf**](https://index.ros.org/p/sdformat_urdf/github-ros-sdformat_urdf/#jazzy)
 ---
