@@ -64,7 +64,7 @@ pip install RPi.GPIO
 
 ### Other ROS Packages
 - [**robot_state_publisher**](https://index.ros.org/p/robot_state_publisher/github-ros-robot_state_publisher/#jazzy): Publishes transforms from URDF to TF2.
-- [**generate-parameters**](https://index.ros.org/p/generate_parameter_library/github-PickNikRobotics-generate_parameter_library/#jazzy)
-- [**foxglove-bridge**](https://index.ros.org/p/foxglove_bridge/github-foxglove-ros-foxglove-bridge/#jazzy)
-- [**sdformat_urdf**](https://index.ros.org/p/sdformat_urdf/github-ros-sdformat_urdf/#jazzy)
+- [**generate-parameters**](https://index.ros.org/p/generate_parameter_library/github-PickNikRobotics-generate_parameter_library/#jazzy): Generates parameters required for robot interaction
+- [**foxglove-bridge**](https://index.ros.org/p/foxglove_bridge/github-foxglove-ros-foxglove-bridge/#jazzy): Foxglove Ros2 API connection
+- [**sdformat_urdf**](https://index.ros.org/p/sdformat_urdf/github-ros-sdformat_urdf/#jazzy): Reformats SDF as URDF
 ---
