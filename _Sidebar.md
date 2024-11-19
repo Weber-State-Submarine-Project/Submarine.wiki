@@ -28,6 +28,7 @@
 - [ESC Motors](SW_ESC_Motors.md)
 - [Orientation Sensor](SW_Orientation_Sensor.md)
 - [Manual Controller](Manual_Control.md)
+- [Foxglove](Foxglove.md)
 - [Launching Everything](SW_Launch.md)
 
 ## Testing
