@@ -1,10 +1,12 @@
 # Weber State University Pool (November 13, 2024)
 
 ### Video of Navigation
+[Youtube Link of Navigation](https://www.youtube.com/watch?v=ezg0shi5dPw)
 
 ---
 
 ### Video of Foxglove
+[Youtube Link of Mapping](https://www.youtube.com/watch?v=-F95UKsr1tg)
 
 ---
 
