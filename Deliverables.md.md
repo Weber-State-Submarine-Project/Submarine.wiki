@@ -15,7 +15,7 @@
 
 | **Deliverable**             | **Description**                                                                 |
 |------------------------------|---------------------------------------------------------------------------------|
-| **Map Visualization**       | Displays the completed pool map.                                               |
+| **Near Real-Time Mapping**       | Renders the map dynamically during data collection                                                |
 | **Start/Stop Controls**     | Includes a button to start/stop the navigation.                                |
 | **Completion Notification** | Alerts the user when mapping is complete.                                      |
 | **Interruption Alerts**     | Sends notifications for manual stops during the mapping process.               |
