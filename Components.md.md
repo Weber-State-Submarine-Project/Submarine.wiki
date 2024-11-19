@@ -1,3 +1,7 @@
+# Introduction
+
+Down below is a list of core components used to create the boat.
+
 | **Part**                           | **Description**                                                                                       | **Voltage Requirement** | **Current Requirement** | **Link**                                                                                 |
 |------------------------------------|-------------------------------------------------------------------------------------------------------|--------------------------|--------------------------|------------------------------------------------------------------------------------------|
 | **PVC Pipes**                      | Structural components used to build the frame of the bot.                                             | N/A                      | N/A                      | [link](https://www.homedepot.com/b/Plumbing-Pipe-Fittings-Pipe-PVC-Pipe/N-5yc1vZ1z18i41)                                                                                 |
