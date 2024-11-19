@@ -167,6 +167,10 @@ This approach involved using the front sonar in combination with an IMU for robo
    - The calculation of `x` and `y` positions based on yaw and distance was sensitive to noise, especially when the boat was near walls or in dynamic water conditions.
 4. **Delayed Recovery**:
    - After turns, the system took several seconds to stabilize and reset the origin for position calculations, reducing responsiveness.
+5. **Logical Errors**:
+   - The x, y positive and negative positions were reset after each 90 degree turn resulting in incorrect results
+6. **Simpler Solution**:
+   - In the end utilizing velocity was easier to manage using our robot_localization node which automatically detects the position using the direction from the IMU and velocity.
 
 ---
 
@@ -191,6 +195,8 @@ This approach involved using the front sonar in combination with an IMU for robo
    - Using additional sonar sensors or GPS for redundancy could improve localization during complex maneuvers.
 3. **Simplified Logic**:
    - Revisiting pose calculation logic to reduce sensitivity to minor errors and noise could make the system more robust.
+4. **Fix Logic**:
+   - Rewrite x,y calculation to add to new starting x,y and change sign negation so it is done to calculate the change in x,y instead of the complete x,y
 
 ---
 
