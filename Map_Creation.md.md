@@ -4,16 +4,7 @@ This section discusses the implementation of 3D mapping for the autonomous boat 
 
 ---
 
-## How It Works
-
-The Octomap system processes incoming point cloud data and constructs a 3D map, which is used for navigation and mapping purposes. Key features include:
-- **Incremental Mapping**: Updates the map dynamically as new data is received.
-- **Sensor Integration**: Processes data from downward-facing sonar and other sensors.
-- **Efficient Representation**: Uses an occupancy grid to store 3D points and free spaces.
-
----
-
-### Overview
+## Overview
 
 Octomap is a probabilistic framework used to create 3D maps from sensor data. It is particularly suited for applications requiring efficient and accurate representations of environments. For the autonomous boat, Octomap was chosen due to its ability to:
 - Dynamically update the map as new data is received.
