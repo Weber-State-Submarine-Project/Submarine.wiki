@@ -57,11 +57,7 @@ The `OrientationToImu` node subscribes to the `orientation_topic` and converts t
 
 ## Code Listings
 
-
-
-```python
-
-### Orientation Publisher
+# Orientation Publisher
 
 ```python
 #!/usr/bin/env python3
@@ -142,7 +138,13 @@ def main(args=None):
 if __name__ == '__main__':
     main()
 
+
+---
+
 ### Orientation to IMU Converter
+
+```markdown
+# Orientation to IMU Converter
 
 ```python
 import rclpy
@@ -194,4 +196,3 @@ def main(args=None):
 
 if __name__ == '__main__':
     main()
-```python
