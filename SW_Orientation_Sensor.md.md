@@ -138,13 +138,11 @@ def main(args=None):
 if __name__ == '__main__':
     main()
 
+```
 
 ---
 
 ### Orientation to IMU Converter
-
-```markdown
-# Orientation to IMU Converter
 
 ```python
 import rclpy
@@ -196,3 +194,5 @@ def main(args=None):
 
 if __name__ == '__main__':
     main()
+
+```
