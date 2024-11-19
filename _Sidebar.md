@@ -22,6 +22,7 @@
 ## Software
 - [Simulation](Simulation.md)
 - [Behavior Tree](Behavior-Tree.md)
+- [Robot Localization (Velocity)](Robot_Localization.md)
 - [Sonars](SW_Sonar_Sensor.md)
 - [ESC Motors](SW_ESC_Motors.md)
 - [Orientation Sensor](SW_Orientation_Sensor.md)
