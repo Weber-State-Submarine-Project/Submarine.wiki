@@ -1,4 +1,4 @@
-# Robot Localization
+# Introduction
 
 This section discusses the implementation of Robot Localization, which is critical for accurate mapping. Localization ensures that the robot's perceived position and orientation align with its actual movement in the real world. Without proper localization, the robot could misinterpret its traveled distance and orientation, leading to inaccurate maps. 
 
@@ -17,6 +17,7 @@ Localization is implemented using the `robot_localization` ROS 2 package, which 
 The following methods were explored but did not yield reliable results for localization:
 - Calculating position using the Ping2 sonar.
 - Estimating velocity based on acceleration data from the BNO085 orientation sensor.
+- Acceleration from BNO085. 
 
 Details about these approaches can be found in the [Outdated/Failed Concepts](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Outdated.md) section.
 
