@@ -17,5 +17,6 @@
 |------------------------------|---------------------------------------------------------------------------------|
 | **Near Real-Time Mapping**       | Renders the map dynamically during data collection                                                |
 | **Start/Stop Controls**     | Includes a button to start/stop the navigation.                                |
+| **Start Notification** | Notifies the user upon initiation of automatic mapping triggered by the user pressing the start button.                                      |
 | **Completion Notification** | Alerts the user when mapping is complete.                                      |
 | **Interruption Alerts**     | Sends notifications for manual stops during the mapping process.               |
