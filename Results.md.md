@@ -3,12 +3,12 @@
 ### Video of Navigation
 [![YouTube Video](https://img.youtube.com/vi/ezg0shi5dPw/0.jpg)](https://www.youtube.com/watch?v=ezg0shi5dPw)
 
-[Youtube Link of Navigation](https://www.youtube.com/watch?v=ezg0shi5dPw)
 
 ---
 
 ### Video of Foxglove
-[Youtube Link of Mapping](https://www.youtube.com/watch?v=-F95UKsr1tg)
+[![YouTube Video](https://img.youtube.com/vi/-F95UKsr1tg/0.jpg)](https://www.youtube.com/watch?v=-F95UKsr1tg)
+
 
 ---
 
