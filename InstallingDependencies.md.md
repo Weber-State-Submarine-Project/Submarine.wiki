@@ -43,7 +43,7 @@ pip install RPi.GPIO
 ---
 
 ### OctoMap Integration
-- [**octomap_server**](https://index.ros.org/p/octomap_server/github-OctoMap-octomap_mapping/#jazzy): ROS server for OctoMap.
+- [**octomap_server**]: ROS server for OctoMap.
 - [**ros-jazzy-octomap-msgs**](https://index.ros.org/p/octomap_msgs/github-octomap-octomap_msgs/#jazzy): ROS message definitions for OctoMap.
 - [**liboctomap-dev**](https://packages.debian.org/buster/liboctomap-dev): OctoMap development libraries.
 
