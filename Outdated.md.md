@@ -342,6 +342,8 @@ int main(int argc, char *argv[])
     return 0;
 }
 
+```
+
 # Velocity Using Lidar (Never Implemented)
 
 An issue was identified with the down sonar struggling to accurately measure distances when navigating the slope of a pool, such as transitioning from the shallow to the deep end. Due to budget constraints that prevented the use of a higher-quality sonar, a potential solution was devised involving the use of a lidar to calculate forward velocity, a low-cost sonar as a front sensor to detect approaching walls, and the Ping2 sonar for depth measurements, which demonstrated better performance on slope transitions.
