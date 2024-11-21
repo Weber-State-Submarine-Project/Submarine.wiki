@@ -42,12 +42,12 @@
 
 ---
 
-### Boat Turning Example
+### Boat Turning Example (Video)
 [![YouTube Video](https://img.youtube.com/vi/fb2pl7n4c80/0.jpg)](https://youtu.be/fb2pl7n4c80)
 
 ---
 
-### Boat Adjusting to Wall Example
+### Boat Adjusting to Wall Example (Video)
 [![YouTube Video](https://img.youtube.com/vi/JjHpoEvGcS8/0.jpg)](https://youtu.be/JjHpoEvGcS8)
 
 ---
