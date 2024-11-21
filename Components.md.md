@@ -2,6 +2,8 @@
 
 Down below is a list of core components used to create the boat.
 
+## Part List
+
 | **Part**                           | **Description**                                                                                       | **Voltage Requirement** | **Current Requirement** | **Link**                                                                                 |
 |------------------------------------|-------------------------------------------------------------------------------------------------------|--------------------------|--------------------------|------------------------------------------------------------------------------------------|
 | **PVC Pipes**                      | Structural components used to build the frame of the bot.                                             | N/A                      | N/A                      | [link](https://www.homedepot.com/b/Plumbing-Pipe-Fittings-Pipe-PVC-Pipe/N-5yc1vZ1z18i41)                                                                                 |
@@ -24,5 +26,8 @@ Down below is a list of core components used to create the boat.
 
 
 ## Hardware Wiring Setup
-![IMG_3783](https://github.com/user-attachments/assets/ee240951-ce29-4cde-bdd5-83503bd37c66)
+
+![IMG_3783](https://github.com/user-attachments/assets/ee240951-ce29-4cde-bdd5-83503bd37c66)  
+**Description**: This image illustrates the hardware wiring setup inside the box. It shows the connections between the Raspberry Pi, ESC motors, sonars, and other components. The layout ensures proper power distribution and signal flow, enabling seamless communication between sensors and the onboard processor.
+
 
