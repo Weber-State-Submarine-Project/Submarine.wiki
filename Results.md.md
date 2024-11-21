@@ -42,6 +42,16 @@
 
 ---
 
+### Boat Turning Example
+[![YouTube Video](https://img.youtube.com/vi/-F95UKsr1tg/0.jpg)](https://youtu.be/fb2pl7n4c80)
+
+
+---
+
+### Boat Adjusting to Wall Example
+
+---
+
 # Roy Complex Pool (November 8, 2024)
 
 ### Video of Navigation
