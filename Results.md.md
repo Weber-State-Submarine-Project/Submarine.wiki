@@ -43,8 +43,7 @@
 ---
 
 ### Boat Turning Example
-[![YouTube Video](https://img.youtube.com/vi/-F95UKsr1tg/0.jpg)](https://youtu.be/fb2pl7n4c80)
-
+[![YouTube Video](https://img.youtube.com/vi/fb2pl7n4c80/0.jpg)](https://youtu.be/fb2pl7n4c80)
 
 ---
 
