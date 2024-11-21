@@ -39,7 +39,7 @@
 |--------------------------|-----------------------|
 | **Total Percent Error** | 7.79%                |
 | **Total Accuracy**      | 92.21%               |
-| **Mapping Time**        | 13 minutes, 16 seconds |
+| **Mapping Time**        | 7 minutes, 46 seconds |
 
 
 ---
