@@ -10,6 +10,9 @@ The behavior tree controls the robot's navigation and mapping process by integra
 
 ---
 
+[![Behavior Tree PDF](https://github.com/user-attachments/assets/ca344831-4801-4433-8673-062602a4e712)](https://github.com/user-attachments/files/17838925/Behavior_Tree.pdf)
+
+---
 ## Key Features
 
 1. **Modularity**: Each task or decision point is encapsulated in individual nodes, enabling easy maintenance and updates.
