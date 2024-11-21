@@ -2,19 +2,19 @@
 - [Project Introduction](Project-Introduction)
 - [Deliverables](Deliverables)
 - [Diagrams](Diagrams)
-- [PINOUT](Pinout)
-- [UserGuide](User-Guide)
+- [Pinout](Pinout)
+- [User Guide](User-Guide)
 - [Results](Results)
 
 ## Installation/Dependencies
 - [Setting up Pi](Setting-Up-Pi)
-- [Setting up ROS2](ROS2)
-- [Library Installations](Installing-Dependencies)
+- [Setting up ROS2](Setting-up-ROS2)
+- [Installing Dependencies](Installing-Dependencies)
 
 ## Hardware
 - [Components](Components)
-- [Boat Construction](Build-A-Boat)
-- [Electronics Case & Waterproofing](Electronic-Box)
+- [Boat Construction](Boat-Construction)
+- [Electronics Box & Waterproofing](Electronic-Box)
 - [Sonars](Sonar)
 - [ESC Motors](Motor)
 - [Orientation Sensor](HW-Orientation-Sensor)
