@@ -1,5 +1,5 @@
 ## Overview
-![Overview_Pinout_V1 3 drawio](https://github.com/user-attachments/assets/7131363c-5d74-429c-8ec6-c7d4dd93fd80)
+![Overview_Pinout drawio_V2 0](https://github.com/user-attachments/assets/da785f88-1b01-4ef8-af84-ae8194a0fbf6)
 
 ## ESC (PWM to Motors / I2C to Pi5)
 ![ESC_Pinout_V1 2 drawio](https://github.com/user-attachments/assets/76fd0b1a-5cdd-4a15-a126-257d91eb7da5)
