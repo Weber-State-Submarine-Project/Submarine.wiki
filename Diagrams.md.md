@@ -6,7 +6,7 @@ This section provides an overview of the key diagrams used in the design and imp
 
 ## Hardware Diagram
 
-![Hardware_Diagram_V2 1 drawio](https://github.com/user-attachments/assets/29de0a63-ec7a-4792-9ad9-873fc3a8e73b)  
+![Hardware Diagram drawioV3 0](https://github.com/user-attachments/assets/50b1d12f-2334-4697-8858-a34e0819fe4b) 
 **Description**: This diagram outlines the connections and relationships between the various hardware components of the boat. It includes sensors, the Raspberry Pi, motors, power sources, and the electronics box. The diagram provides a high-level view of the system's physical architecture and wiring.
 
 ---
