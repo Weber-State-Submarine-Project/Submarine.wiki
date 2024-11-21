@@ -67,6 +67,12 @@ Although the ESC specifications recommend a minimum voltage of 12V, testing reve
 
 ---
 
+## Pinout Diagram
+## ESC (PWM to Motors / I2C to Pi5)
+![ESC_Pinout drawio_V1 3](https://github.com/user-attachments/assets/2203b2d5-46db-4ee3-bbe5-b737a8598d4b)
+
+---
+
 ## Motor Mount
 
 ![motor_mount](https://github.com/user-attachments/assets/f3360c8f-7b31-441f-9690-0e5d59ca26a7)  
