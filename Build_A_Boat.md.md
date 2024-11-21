@@ -16,9 +16,14 @@ The following materials were used to construct the boat:
 
 ---
 
-## Dimensions
+## Basic Dimensions of PVC Boat (Without Box)
 
-(Include the dimensions of the boat or specific components here if available.)
+| **Measurement** | **Value (inches)** | **Value (meters)** |
+|------------------|--------------------|--------------------|
+| Height           | 7.75              | 0.19685            |
+| Length           | 22.5              | 0.5715             |
+| Width            | 12.9              | 0.32766            |
+
 
 ---
 
