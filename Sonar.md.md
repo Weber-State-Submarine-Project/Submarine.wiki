@@ -104,9 +104,18 @@ The Blue Robotics Ping2 Sonar was chosen as the front-facing sonar. While using 
 
 ---
 
+## Pinout Diagram
+
+![Sonar_Pinout_V1 2 drawio](https://github.com/user-attachments/assets/bf3b9b18-898f-4909-a80e-650491b3ac5e)  
+**Description**: This diagram provides a detailed pinout for the sonar and other connected hardware components. It specifies the connections between the Raspberry Pi GPIO pins, power sources, and sensors, ensuring accurate wiring for optimal functionality. Use this diagram as a reference during setup and troubleshooting.
+
+---
+
 ## Sonar Mount
 
 ![sonar_mount](https://github.com/user-attachments/assets/7454f793-f45c-46f6-ae12-3c394656287e)  
 **Description**: The sonar mount, designed by the HAFB LaunchPad team, securely attaches the sonar sensors to the boat, ensuring accurate positioning and stability.
 
 ---
+
+
