@@ -55,6 +55,7 @@
 # Roy Complex Pool (November 8, 2024)
 
 ### Video of Navigation
+[![YouTube Video](https://img.youtube.com/vi/1dNiwCoD4u4/0.jpg)](https://youtu.be/1dNiwCoD4u4)
 
 ---
 
