@@ -31,9 +31,5 @@ This section provides an overview of the key diagrams used in the design and imp
 **Description**: This behavior tree diagram demonstrates the decision-making process of the autonomous boat. It breaks down tasks and actions, such as navigation, obstacle avoidance, and data collection, into a hierarchical structure. The tree aids in understanding the logic and flow of the boat's autonomous behaviors.
 
 ---
-[Behavior_Tree.pdf](https://github.com/user-attachments/files/17838982/Behavior_Tree.pdf)
-
-
-
 
 This section serves as a reference for understanding the system's design and functionality through visual representations.
