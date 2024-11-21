@@ -1,42 +1,42 @@
 ## Home
-- [Project Introduction](ProjectIntroduction)
+- [Project Introduction](Project-Introduction)
 - [Deliverables](Deliverables)
 - [Diagrams](Diagrams)
 - [PINOUT](Pinout)
-- [UserGuide](UserGuide)
+- [UserGuide](User-Guide)
 - [Results](Results)
 
 ## Installation/Dependencies
-- [Setting up Pi](SettingUpPi)
+- [Setting up Pi](Setting-Up-Pi)
 - [Setting up ROS2](ROS2)
-- [Library Installations](InstallingDependencies)
+- [Library Installations](Installing-Dependencies)
 
 ## Hardware
 - [Components](Components)
-- [Boat Construction](Build_A_Boat)
-- [Electronics Case & Waterproofing](ElectronicCase)
+- [Boat Construction](Build-A-Boat)
+- [Electronics Case & Waterproofing](Electronic-Box)
 - [Sonars](Sonar)
 - [ESC Motors](Motor)
-- [Orientation Sensor](HW_Orientation_Sensor)
+- [Orientation Sensor](HW-Orientation-Sensor)
 
 ## Software
 - [Simulation](Simulation)
 - [Behavior Tree](Behavior-Tree)
-- [Map Creation](Map_Creation)
-- [Robot Localization (Velocity)](Robot_Localization)
-- [Sonars](SW_Sonar_Sensor)
-- [ESC Motors](SW_ESC_Motors)
-- [Orientation Sensor](SW_Orientation_Sensor)
-- [Manual Controller](Manual_Control)
+- [Map Creation](Map-Creation)
+- [Robot Localization (Velocity)](Robot-Localization)
+- [Sonars](SW-Sonar)
+- [ESC Motors](SW-ESC-Motors)
+- [Orientation Sensor](SW-Orientation-Sensor)
+- [Manual Controller](Manual-Control)
 - [Foxglove](Foxglove)
-- [Launching Everything](SW_Launch)
+- [Launching Everything](SW-Launch)
 
 ## Testing
-- [Test Plan](TestPlan)
+- [Test Plan](Test-Plan)
 
 
 ## Resources
 - [OUR/Demo Day Poster](Poster)
 - [SSH](SSH)
-- [Data Sheets](DataSheets)
+- [Data Sheets](Data-Sheets)
 - [Outdated/Failed Concepts](Outdated) 
