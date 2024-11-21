@@ -69,6 +69,9 @@ The Garmin speed sensor was originally intended to measure velocity to enhance r
 
 The image above shows the Garmin speed sensor that was integrated into the system but ultimately not utilized.
 
+![Speed_Pinout_V1 2 drawio](https://github.com/user-attachments/assets/a543ee4a-8d54-44db-bf6c-5fbdb9784594)
+
+The image above shows the hardware diagram of how this was intended to be connected to the Pi 5
 ---
 
 ## Why It Didn't Work
