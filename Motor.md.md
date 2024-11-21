@@ -68,8 +68,10 @@ Although the ESC specifications recommend a minimum voltage of 12V, testing reve
 ---
 
 ## Pinout Diagram
-## ESC (PWM to Motors / I2C to Pi5)
-![ESC_Pinout drawio_V1 3](https://github.com/user-attachments/assets/2203b2d5-46db-4ee3-bbe5-b737a8598d4b)
+
+![ESC_Pinout drawio_V1 3](https://github.com/user-attachments/assets/2203b2d5-46db-4ee3-bbe5-b737a8598d4b)  
+**Description**: This pinout diagram illustrates the connections between the Raspberry Pi, ESCs (Electronic Speed Controllers), and the motors. It provides clear details on signal, power, and ground wiring to ensure accurate motor control and system functionality. Use this diagram as a guide during hardware setup and debugging.
+
 
 ---
 
