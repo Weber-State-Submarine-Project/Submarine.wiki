@@ -13,7 +13,7 @@ This section provides an overview of the key diagrams used in the design and imp
 
 ## Hardware Layout
 
-![HardwareLayout_v2 0 drawio](https://github.com/user-attachments/assets/45f1f870-002f-4e09-9251-a83ceb3ba54e)  
+![HardwareLayout drawio_V3 0](https://github.com/user-attachments/assets/95f91c6d-6319-487e-8db4-476fcebb6bf9) 
 **Description**: This layout illustrates the physical positioning of the hardware components on the boat. It shows how elements like the sonars, electronics box, and propulsion system are arranged to ensure functionality, balance, and ease of access.
 
 ---
