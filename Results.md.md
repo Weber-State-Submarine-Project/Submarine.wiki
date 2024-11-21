@@ -48,6 +48,7 @@
 ---
 
 ### Boat Adjusting to Wall Example
+[![YouTube Video](https://img.youtube.com/vi/JjHpoEvGcS8/0.jpg)](https://youtu.be/JjHpoEvGcS8)
 
 ---
 
