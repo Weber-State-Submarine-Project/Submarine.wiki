@@ -1,3 +1,5 @@
+# [Technical Design](Technical-Design)
+
 ## Home
 - [Project Introduction](Project-Introduction)
 - [Deliverables](Deliverables)
