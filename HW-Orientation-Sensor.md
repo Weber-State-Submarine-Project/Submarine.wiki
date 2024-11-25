@@ -44,6 +44,22 @@ This project focuses primarily on the gyroscope for turning and stabilization. A
 
 ---
 
+### Composite Sensor Maximum Data Rates
+
+| **Sensor**               | **Maximum Data Rate (Hz)** |
+|--------------------------|----------------------------|
+| Gyro Rotation Vector     | 1000 Hz                    |
+| Rotation Vector          | 400 Hz                     |
+| Gaming Rotation Vector   | 400 Hz                     |
+| Geomagnetic Rotation Vector | 90 Hz                  |
+| Gravity                  | 400 Hz                     |
+| Linear Acceleration      | 400 Hz                     |
+| Accelerometer            | 500 Hz                     |
+| Gyroscope                | 400 Hz                     |
+| Magnetometer             | 100 Hz                     |
+
+---
+
 ### PINOUT Diagram
 
 ![BNO085](https://github.com/user-attachments/assets/5866b19c-0f4e-42cb-b916-0b6bc21c92c8)  
