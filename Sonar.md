@@ -50,6 +50,18 @@ For additional implementation details, refer to the [UART Communication and Dist
 
 ---
 
+
+### UART Communication Parameters
+
+| **Parameter**    | **Value**   |
+|------------------|-------------|
+| Baud Rate        | 115,000     | 
+| Sampling Rate    | 11,500      |
+
+
+
+---
+
 ## Blue Robotics Ping2 Sonar
 
 The Blue Robotics Ping2 Sonar was chosen as the front-facing sonar. While using only Ping2 sonars was preferred, budget limitations restricted the purchase to a single unit. The Ping2 Sonar is well-suited for underwater robotics and exploration applications. It was observed that the Ping2 could reliably provide readings while facing downward during depth transitions from shallow to deep water. However, it was designated for front-facing usage to support robot localization, making it unsuitable for depth sensing in this configuration.
