@@ -60,6 +60,27 @@ This project focuses primarily on the gyroscope for turning and stabilization. A
 
 ---
 
+### Composite Sensor Calibration Measurement Performance
+
+| **Sensor**                 | **Performance Metric**       | **Value**       |
+|----------------------------|------------------------------|-----------------|
+| **Rotation Vector**        | Nominal Dynamic Rotation Error | 3.5°           |
+|                            | Static Rotation Error         | 2.0°           |
+| **Gaming Rotation Vector** | Nominal                      |                 |
+|                            | Dynamic Non-heading Error     | 2.5°           |
+|                            | Static Non-heading Error      | 1.5°           |
+|                            | Dynamic Heading Drift         | 0.5°/min       |
+| **Geomagnetic Rotation Vector** | Nominal Dynamic Rotation Error | 4.5°    |
+|                            | Static Rotation Error         | 3.0°           |
+| **Gravity**                | Nominal Static Angle Error    | 1.5°           |
+| **Linear Acceleration**    | Nominal Dynamic Accuracy      | 0.35 m/s²      |
+| **Accelerometer**          | Nominal Dynamic Accuracy      | 0.3 m/s²       |
+| **Gyroscope**              | Nominal Dynamic Accuracy      | 3.1°/s         |
+| **Magnetometer**           | Either Dynamic Accuracy       | 1.4 µT         |
+
+
+---
+
 ### PINOUT Diagram
 
 ![Orientation_Pinout_V2 0 drawio](https://github.com/user-attachments/assets/da7ae79d-92cb-4520-a05a-de3a8f891ac8)  
