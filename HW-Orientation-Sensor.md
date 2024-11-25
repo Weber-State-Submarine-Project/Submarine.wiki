@@ -62,6 +62,6 @@ This project focuses primarily on the gyroscope for turning and stabilization. A
 
 ### PINOUT Diagram
 
-![BNO085](https://github.com/user-attachments/assets/5866b19c-0f4e-42cb-b916-0b6bc21c92c8)  
+![Orientation_Pinout_V2 0 drawio](https://github.com/user-attachments/assets/da7ae79d-92cb-4520-a05a-de3a8f891ac8)  
 **Description**: This pinout diagram details the connections for the BNO085 orientation sensor. It specifies the power, ground, and communication lines required for proper integration with the Raspberry Pi. Use this diagram to ensure the sensor is wired correctly for accurate orientation data during operation.
 
