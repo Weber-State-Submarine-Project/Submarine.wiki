@@ -27,6 +27,7 @@ The `OrientationPublisher` node initializes the BNO08X orientation sensor and pu
 - Uses the I2C protocol to communicate with the sensor.
 - Enables multiple sensor features, including accelerometer, gyroscope, magnetometer, linear acceleration, and rotation vector.
 - Publishes data at a fixed interval using a timer.
+- Reads in data at 10hz to stabilize imu readings and reduce computational load on the Raspberry Pi
 
 #### Key Features:
 - **Error Handling**: Includes runtime error handling to manage sensor issues gracefully.
