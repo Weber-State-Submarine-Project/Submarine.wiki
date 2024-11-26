@@ -8,8 +8,13 @@ The format of this document varies, but a good technical design will include, at
 ## 1. Introduction
 This section explains in general terms what your device is and what problem it solves.
 
+Maintaining pools is a challenging task, and neglect can lead to costly repairs. For example, the Roy Complex faced a two-year shutdown due to significant issues, including broken boilers, rusted and damaged pool floors, and other structural problems. These challenges resulted in a $2 million repair and renovation effort.
+
+The initial goal of this project was to design a water vehicle capable of mapping the pool and identifying surface damages. However, due to the complexity of the task, the focus shifted to autonomous navigation and mapping, which forms the core of this project. While there are pool cleaning robots available on the market, none provide the capability to alert users to potential structural damages. This highlights the need for a product like this, aimed at enhancing pool maintenance through automation and early detection.
+
 ## 2. Scope
-This section defines the scope of the document. The scope tells the reader what the document covers and, more importantly, what it doesn’t.
+This document outlines the design and implementation of a solution addressing a critical aspect of pool maintenance: autonomous pool mapping. It focuses on the system's capabilities and design for creating pool maps but does not address the detection of surface damages or pool cleaning functionalities. This focuses purely on the creation of the boat, components used for navigation, and the navigation behaviors.
+
 
 ## 3. Design Overview
 ### 3.1 Requirements
