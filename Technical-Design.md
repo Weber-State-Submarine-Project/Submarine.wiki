@@ -21,12 +21,6 @@ In this section, we’ll delve into the project’s requirements, dependencies, 
 potential design alternatives.
 
 ### 3.1 Requirements
-This section enumerates the design requirements (i.e., what the device must do). Requirements usually fall into sub-categories such as:
-- Functional requirements
-- Performance requirements
-- Interface requirements  
-
-All the requirements should be testable (see Section 5).
 
 There are two main focuses, a vehicle able to autonomously create 3D maps of a rectangular swimming pool, and a user app to view the progress it's making. Here are tables of our deliverables:
 
