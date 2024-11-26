@@ -22,7 +22,7 @@ potential design alternatives.
 
 ### 3.1 Requirements
 
-There are two main focuses, a vehicle able to autonomously create 3D maps of a rectangular swimming pool, and a user app to view the progress it's making. Here are tables of our deliverables:
+There are two main focuses, a vehicle able to autonomously create 3D maps of a rectangular swimming pool, and a user app to view the progress it's making. Here are tables of our [deliverables](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Deliverables):
 
 #### 3.1.1 Autonomous Mapping Deliverables
 
