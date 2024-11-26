@@ -1,3 +1,15 @@
+# Introduction
+
+Swimming pool maintenance is a critical yet challenging task, as neglect can lead to costly repairs and operational downtime. This project aims to address a key aspect of pool upkeep through the development of an autonomous pool mapping system. By creating a reliable and efficient solution, this system seeks to aid in maintaining pool infrastructure and ensuring timely intervention for potential issues.
+
+The project focuses on designing and implementing a water vehicle capable of mapping pool floors and walls autonomously. Using advanced sensors and real-time processing, the system generates accurate 3D maps, which are vital for monitoring pool conditions. While existing pool cleaning robots specialize in removing debris, they lack the capability to provide detailed maps or insights into structural conditions, highlighting the need for this innovative solution.
+
+The deliverables include:
+
+- Autonomous Mapping: A robust system for generating precise 3D maps of the pool environment.
+- User Application: A user-friendly interface via the Foxglove application, providing real-time mapping visualization and controls.
+This document outlines the project's scope, implementation, and features, emphasizing the system's contributions to efficient pool maintenance and management
+
 ## Deliverables
 
 ### Autonomous Mapping
