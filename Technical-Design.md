@@ -16,6 +16,10 @@ This document outlines the design and implementation of a solution addressing a 
 
 
 ## 3. Design Overview
+
+In this section, we’ll delve into the project’s requirements, dependencies, theory of operation, and explore
+potential design alternatives.
+
 ### 3.1 Requirements
 This section enumerates the design requirements (i.e., what the device must do). Requirements usually fall into sub-categories such as:
 - Functional requirements
@@ -23,6 +27,30 @@ This section enumerates the design requirements (i.e., what the device must do).
 - Interface requirements  
 
 All the requirements should be testable (see Section 5).
+
+There are two main focuses, a vehicle able to autonomously create 3D maps of a rectangular swimming pool, and a user app to view the progress it's making. Here are tables of our deliverables:
+
+#### 3.1.1 Autonomous Mapping Deliverables
+
+| **Deliverable**             | **Description**                                                                 |
+|------------------------------|---------------------------------------------------------------------------------|
+| **3D Mapping**              | Generates a map of the pool floor and walls.                          |
+| **Surface-Level Mapping**   | Operates at the water surface to complete the mapping process.                 |
+| **Initial Positioning**     | Requires the boat to start with a wall .5-2 meters to the left and open space in front (2+meters). For proper mapping the boat must start facing in the direction that the depth changes |
+| **Wireless Communication**  | Transmits data and messages via Wi-Fi to the user app (Foxglove).                        |
+| **Rectangular Pools Only**  | Optimized for rectangular-shaped pools.                                        |
+| **Excludes Objects**        | Does not include floating objects, ladders, or stairs in the map.              |
+
+#### 3.1.2 User Application (Foxglove) Deliverables
+
+| **Deliverable**             | **Description**                                                                 |
+|------------------------------|---------------------------------------------------------------------------------|
+| **Near Real-Time Mapping**       | Renders the map dynamically during data collection                                                |
+| **Start/Stop Controls**     | Includes a button to start/stop the navigation.                                |
+| **Start Notification** | Notifies the user upon initiation of automatic mapping triggered by the user pressing the start button.                                      |
+| **Completion Notification** | Alerts the user when mapping is complete.                                      |
+| **Interruption Alerts**     | Sends notifications for manual stops during the mapping process.               |
+
 
 ### 3.2 Constraints
 This section enumerates the design constraints (i.e., what limitations are imposed on the design). Constraints include:
