@@ -138,7 +138,6 @@ The project budget was strictly constrained to the $1,084.85 grant. The table be
 
 This comprehensive breakdown ensures clarity in resource allocation, project planning, and financial management.
 
-
 #### 3.2.2 Physical Limitations
 
 The design and functionality of the autonomous pool mapping system are constrained by several physical factors, including environmental conditions, component specifications, and operational requirements:
@@ -161,7 +160,6 @@ The design and functionality of the autonomous pool mapping system are constrain
 ##### **5. Waterproofing**
 - Electronics must remain fully sealed to prevent water damage. This introduces design challenges in routing cables and ensuring that connectors maintain a waterproof seal.
 - Prolonged exposure to chlorine and other pool chemicals can degrade materials, requiring additional protective coatings and careful material selection.
-
 
 #### 3.2.3 Scheduling Constraints
 
@@ -210,6 +208,8 @@ The development of the autonomous pool mapping system incorporates several safet
 
 By addressing these safety considerations, the system was designed to minimize risks and ensure reliable operation in a pool environment.
 
+---
+
 ### 3.3 Applicable Standards
 
 The autonomous pool mapping system adheres to the following engineering standards to ensure compatibility, reliability, and efficient communication between components:
@@ -236,12 +236,17 @@ The autonomous pool mapping system adheres to the following engineering standard
 
 By leveraging these standards, the system ensures reliable performance, seamless integration, and scalability for future enhancements or additional features.
 
+---
+
 ### 3.4 Dependencies
 
+The following list all dependencies the autonomous pool mapping boat requires.
+
 #### **1. Power Supplies**
-- **LiPo Battery (14.8V)**: Provides power to the ESCs and motors.
+- **LiPo Battery (14.8V)**: Provides power to the ESCs and Pi.
+- **DC-to-DC Converter**: Steps down voltage (14.8V to 8.5V) for sensors and other low-power components.
+- **USB Buck Converter**: Steps down voltage (14.8V to 5V) for Pi 5.
 - **Raspberry Pi Power Supply (5.1V, 3A)**: Powers the Raspberry Pi for running software and managing components.
-- **DC-to-DC Converter**: Steps down voltage for sensors and other low-power components.
 
 #### **2. Structural and Environmental Requirements**
 - **Waterproof Enclosure**: Protects electronic components from water ingress during operation.
@@ -253,13 +258,35 @@ By leveraging these standards, the system ensures reliable performance, seamless
 - **PWM Hat**: Provides motor control via the I2C bus.
 
 #### **4. Software Dependencies**
-- **ROS 2**: Required for running navigation and mapping nodes.
+- [Ros2 Jazzy](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Setting-up-ROS2): Required for running navigation and mapping nodes.
 - **Foxglove**: Provides a user-friendly interface for monitoring and control.
 - [All Software Dependencies](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Installing-Dependencies)
 
+---
 
 ### 3.5 Theory of Operation
-This section provides a high-level overview of the design, including block diagrams and possibly flow charts. Each block's functionality and integration should be explained.
+
+The **Theory of Operation** section provides a high-level overview of the system's design and functionality. It includes block diagrams, flowcharts, and visual representations to explain the integration of components and how they work together.
+
+#### **Overview**
+The autonomous pool mapping system operates as a modular design where hardware components, software nodes, and user interfaces interact seamlessly. Each module performs a specific function, such as sensing, control, or communication, and collectively enables the boat to navigate and map the pool autonomously.
+
+#### **Key Components**
+- **Sensors**: Sonar sensors (front, side, and down) provide distance measurements for mapping and navigation.
+- **Actuators**: Motors controlled via the PWM Hat enable propulsion and maneuverability.
+- **Controller**: The Raspberry Pi serves as the central processor, managing sensor data, motor control, and user interactions.
+- **Software Nodes**: ROS 2 nodes process sensor inputs, execute navigation algorithms, and publish data to topics for real-time monitoring.
+
+#### **Additional Resources**
+Explore the following pages for detailed diagrams and visualizations:
+- [Pinouts](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Pinout): Details the wiring and connections for all components.
+- [Block Diagrams](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Diagrams): Provides a graphical representation of the system's design and component integration.
+- [RQT Graph](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/RQT-Graph): Illustrates the ROS 2 node-to-node communication within the system.
+- [Behavior Tree](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Behavior-Tree): Describes the decision-making process for autonomous navigation and mapping.
+
+By combining these elements, the system ensures reliable operation and delivers accurate mapping results in a controlled pool environment.
+
+---
 
 ### 3.6 Design Alternatives
 (Optional) Include if alternative designs were considered and rejected. Present each alternative and the reasons for its rejection.
