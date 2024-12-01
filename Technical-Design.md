@@ -289,7 +289,29 @@ By combining these elements, the system ensures reliable operation and delivers 
 ---
 
 ### 3.6 Design Alternatives
-(Optional) Include if alternative designs were considered and rejected. Present each alternative and the reasons for its rejection.
+
+The design process involved evaluating multiple alternatives to achieve the project’s objectives. While some designs were explored, they were ultimately rejected due to various limitations or challenges. This section highlights the alternatives considered and the reasons for their rejection.
+
+#### **Overview of Alternatives**
+1. **Original Submarine Design**:
+   - Initially, the project focused on creating a fully submerged submarine capable of mapping and detecting damages in pools. However, this approach was deemed too complex within the project’s timeline and scope.
+   - **Reason for Rejection**: The added complexity of underwater navigation, waterproofing, and damage detection made it unfeasible to complete within the allocated time and budget.
+
+2. **Speed Sensor-Based Localization**:
+   - A Garmin speed sensor was proposed for velocity measurements to assist with localization. The system relied on detecting movement through water currents.
+   - **Reason for Rejection**: Testing revealed the speed sensor was ineffective at low speeds, as the water wheel did not rotate sufficiently to produce reliable data.
+
+3. **Acceleration-Based Localization**:
+   - The BNO085 orientation sensor’s acceleration data was considered for estimating velocity and position.
+   - **Reason for Rejection**: The data was too noisy, leading to significant inaccuracies. Efforts to calibrate the sensor or filter the noise did not yield satisfactory results.
+
+#### **Detailed Documentation**
+For more information on these and other rejected concepts, visit:  
+[Outdated/Failed Concepts/Alternatives](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Outdated)
+
+By exploring and rejecting these alternatives, the project team was able to focus on a streamlined and achievable solution.
+
+---
 
 ## 4. Design Details
 This section provides sufficient detail for another engineer to understand and duplicate your design.  
@@ -297,6 +319,16 @@ This section provides sufficient detail for another engineer to understand and d
 - Include excerpts as figures if they clarify key points.  
 
 As a general rule, this section should constitute more than half of the technical design document (excluding Appendices).
+
+### Hardware Design
+
+[]()
+[]()
+[]()
+[]()
+[]()
+
+### Software Design
 
 ## 5. Testing
 This section enumerates the tests performed to verify that the design meets the requirements. For each test:
