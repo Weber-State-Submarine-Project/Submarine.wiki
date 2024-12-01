@@ -163,10 +163,52 @@ The design and functionality of the autonomous pool mapping system are constrain
 - Prolonged exposure to chlorine and other pool chemicals can degrade materials, requiring additional protective coatings and careful material selection.
 
 
-#### 3.2.3 Scheduling constraints
+#### 3.2.3 Scheduling Constraints
 
-#### 3.2.4 Safety considerations 
+The development of the autonomous pool mapping system faced several scheduling constraints due to project timelines, resource availability, and external factors:
 
+##### **1. Academic Timeline**
+- The project needed to be completed within the duration of an academic year, limiting the time available for iterative design, testing, and refinement.
+- Deadlines for key milestones, such as Preliminary Design Review (PDR - April 18th, 2024), Demo Day (November 21st, 2024), and Final Design Review (FDR - December 4th, 2024), required prioritizing deliverables and focusing on core functionalities over additional features.
+
+##### **2. Resource Availability**
+- Access to testing facilities, such as swimming pools, was limited due to facility operating hours, maintenance schedules, and external bookings. Coordinating access required advanced planning to align with team availability.
+- Collaboration with external teams (e.g., 3D printing and design assistance) introduced delays due to their availability and workload.
+
+##### **3. Development Phases**
+- **Design Phase**: Time was allocated for researching and selecting components, as well as creating the boat’s structural and system design.
+- **Purchase Phase**: Time dedicated when purchasing components and waiting for them to arrive.
+- **Implementation Phase**: Sensor integration, software development, and waterproofing required careful scheduling to avoid bottlenecks.
+- **Testing Phase**: Limited access to pools for real-world trials necessitated efficient test plans, focusing on critical features like mapping and navigation. Backup testing was performed in alternative water settings when pools were unavailable.
+
+##### **4. Contingency Planning**
+- Unexpected challenges, such as equipment malfunctions, sensor integration issues, or delays in component delivery, required reallocating time from other phases.
+- Reducing scope (e.g., excluding damage detection) allowed the team to focus on completing the mapping functionality within the timeline.
+
+By carefully managing the schedule, coordinating with pool facilities, and prioritizing essential deliverables, the project successfully met its core objectives within the given constraints.
+
+#### 3.2.4 Safety Considerations
+
+The development of the autonomous pool mapping system incorporates several safety considerations to ensure the protection of users, equipment, and the environment:
+
+##### **1. Electrical Safety**
+- **Waterproofing Electronics**: All electronic components are housed in a waterproof enclosure to prevent short circuits or damage from water ingress. Cable glands and epoxy resin were used to secure connections and ensure complete sealing. As well as the components were sprayed with CorrosionX to allow them to function even when underwater.
+
+##### **2. Mechanical Safety**
+- **Propeller Guards**: The brushless motors powering the boat are equipped with protective covers to prevent accidental contact with the propellers. Although it should be note not to place any components or body parts where the propellers should spin.
+- **Stable Design**: The boat’s frame was carefully designed for proper weight distribution, minimizing the risk of capsizing during operation. As well as due to the hollow base, the boat is able to pivot and turn in place.
+
+##### **3. Pool Environment**
+- **Non-Toxic Materials**: Materials used, such as PVC pipes and resin coatings, were chosen for their resistance to chlorine and safety in a pool environment.
+- **Chemical Resistance**: Epoxy coatings were applied to the enclosure to prevent degradation from pool chemicals over time.
+- **Limitation on Speed**: Speed limitations of the vehicle was applied to limit collision damage of the pool walls.
+
+##### **4. User Safety**
+- **Remote Operation**: The boat is controlled wirelessly via the Foxglove app, eliminating the need for users to be in the pool during operation.
+- **Clear Start/Stop Mechanism**: The system includes a user-friendly interface with start/stop controls to ensure safe and intentional operation.
+- **Manual Control**: The boat can be controlled manually by a controller to retrieve the device if in a unsafe/unreachable position.
+
+By addressing these safety considerations, the system was designed to minimize risks and ensure reliable operation in a pool environment.
 
 ### 3.3 Applicable Standards
 This section lists the engineering standards applicable to the design (if any). For example, standards for:
