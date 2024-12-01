@@ -81,6 +81,23 @@ This project focuses primarily on the gyroscope for turning and stabilization. A
 
 ---
 
+### I2C Timing Characteristics
+
+| **Parameter**                | **Symbol** | **Conditions**         | **Min** | **Max** | **Unit** |
+|------------------------------|------------|------------------------|---------|---------|----------|
+| SCL clock frequency          |            |                        |         | 400     | kHz      |
+| SCL high period              | t_high     |                        | 0.6     |         | μs       |
+| SCL low period               | t_low      |                        | 1.3     |         | μs       |
+| Rise time for SCL and SDA    |            | 10pF < Cb < 400pF      | 20+0.1Cb|         | ns       |
+| Fall time for SCL and SDA    |            | 10pF < Cb < 400pF      | 20+0.1Cb|         | ns       |
+| SDA setup time               | t_su       |                        | 0.1     |         | μs       |
+| SDA hold time                | t_h        |                        | 0       |         | μs       |
+| Hold time for start condition| t_hst      |                        | 0.6     |         | μs       |
+| Setup time for a stop condition | t_susp  |                        | 0.6     |         | μs       |
+| Idle time between accesses   | t_bf       |                        | 1.3     |         | μs       |
+
+---
+
 ### PINOUT Diagram
 
 ![Orientation_Pinout_V2 0 drawio](https://github.com/user-attachments/assets/da7ae79d-92cb-4520-a05a-de3a8f891ac8)  
