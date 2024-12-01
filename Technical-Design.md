@@ -211,19 +211,52 @@ The development of the autonomous pool mapping system incorporates several safet
 By addressing these safety considerations, the system was designed to minimize risks and ensure reliable operation in a pool environment.
 
 ### 3.3 Applicable Standards
-This section lists the engineering standards applicable to the design (if any). For example, standards for:
-- USB
-- I2C
-- SPI
-- CAN
-- RS-232
-- Ethernet  
+
+The autonomous pool mapping system adheres to the following engineering standards to ensure compatibility, reliability, and efficient communication between components:
+
+#### **1. USB (Universal Serial Bus)**
+- **Standards**: USB 2.0 and USB 3.0  
+- **Description**:  
+  - USB 2.0 is utilized for interfacing sonar sensors (e.g., Ping2) and UART-to-USB adapters for serial communication.  
+  - USB 3.0, with its higher data transfer rates, is used where faster communication is required, ensuring minimal latency for real-time operations.  
+- **Compliance Benefits**:
+  - Supports a wide range of devices with backward compatibility between USB 2.0 and USB 3.0.
+  - Ensures reliable, high-speed communication for transferring sensor data.
+  - Simplifies device connection and configuration through plug-and-play functionality.
+
+#### **2. I2C (Inter-Integrated Circuit)**
+- **Standard**: I2C Bus Specification (Version 2.1)  
+- **Description**:  
+  - The I2C protocol is used to connect the Raspberry Pi to the Adafruit PWM Hat and the BNO085 orientation sensor.
+  - Facilitates communication with multiple devices over a single bus, reducing the complexity of wiring.  
+- **Compliance Benefits**:
+  - Enables efficient and synchronous communication for controlling motors and reading sensor data.
+  - Allows expansion of the system with additional I2C-compatible devices as needed.
+  - Ensures compatibility with the wide ecosystem of I2C-enabled hardware.
+
+By leveraging these standards, the system ensures reliable performance, seamless integration, and scalability for future enhancements or additional features.
 
 ### 3.4 Dependencies
-This section specifies the external devices or supplies required for the device to function, such as:
-- Power supplies
-- Clocks
-- Microprocessor buses  
+
+#### **1. Power Supplies**
+- **LiPo Battery (14.8V)**: Provides power to the ESCs and motors.
+- **Raspberry Pi Power Supply (5.1V, 3A)**: Powers the Raspberry Pi for running software and managing components.
+- **DC-to-DC Converter**: Steps down voltage for sensors and other low-power components.
+
+#### **2. Structural and Environmental Requirements**
+- **Waterproof Enclosure**: Protects electronic components from water ingress during operation.
+- **Pool Environment**: A controlled environment for testing and operation.
+
+#### **3. External Hardware**
+- **UART-to-USB Adapters**: Facilitate communication between the Raspberry Pi and sonar sensors.
+- **Cable Glands**: Ensure waterproof cable routing into the enclosure.
+- **PWM Hat**: Provides motor control via the I2C bus.
+
+#### **4. Software Dependencies**
+- **ROS 2**: Required for running navigation and mapping nodes.
+- **Foxglove**: Provides a user-friendly interface for monitoring and control.
+- [All Software Dependencies](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Installing-Dependencies)
+
 
 ### 3.5 Theory of Operation
 This section provides a high-level overview of the design, including block diagrams and possibly flow charts. Each block's functionality and integration should be explained.
