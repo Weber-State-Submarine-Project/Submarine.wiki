@@ -69,7 +69,7 @@ The project was divided into two primary phases: Research and Project Execution,
 
 ###### 2. Project Execution Phases (80% - 240 hours)
 
-####### Design Phase (50 hours)
+###### Design Phase (50 hours)
 - **Requirements Refinement**: 10 hours  
   Adjustment and clarification of initial requirements based on research findings.
 - **Hardware and Software Design**: 20 hours  
@@ -77,7 +77,7 @@ The project was divided into two primary phases: Research and Project Execution,
 - **Prototyping and Testing**: 20 hours  
   Creation and evaluation of preliminary versions of hardware and software.
 
-####### Mapping and Navigation Development (110 hours)
+###### Mapping and Navigation Development (110 hours)
 - **Movement Control Software**: 20 hours  
   Implementation of control algorithms for motor operation.
 - **Autonomous Navigation Algorithms**: 70 hours  
@@ -85,17 +85,17 @@ The project was divided into two primary phases: Research and Project Execution,
 - **Testing Navigation and Detection**: 20 hours  
   Verification of mapping accuracy and obstacle detection functionality.
 
-####### Hardware Implementation and Testing (40 hours)
+###### Hardware Implementation and Testing (40 hours)
 - **Hardware Integration**: 20 hours  
   Assembly of hardware components into a cohesive system.
 - **Testing and Validation**: 20 hours  
   Validation of hardware performance and compatibility.
 
-####### Software and Hardware Integration (20 hours)
+###### Software and Hardware Integration (20 hours)
 - **Integration of Components**: 20 hours  
   Synchronization of software and hardware functionalities.
 
-####### Testing, Refinement, and Deployment (20 hours)
+###### Testing, Refinement, and Deployment (20 hours)
 - **Comprehensive Testing**: 10 hours  
   End-to-end validation of the entire system.
 - **Refinement and Optimization**: 5 hours  
