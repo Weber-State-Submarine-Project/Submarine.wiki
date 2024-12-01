@@ -55,6 +55,102 @@ This section enumerates the design constraints (i.e., what limitations are impos
 
 Often, constraints are verified through analysis rather than direct testing.
 
+### 3.2.1 Materials, Costs, and Hours
+
+The project required significant time and resources, combining labor, research, design, and implementation efforts. The total estimated effort amounted to over 300 hours per team member, with a detailed breakdown provided below. The financial constraint was set by an OUR grant of $1,084.85, which defined the allowable budget for the components and materials used in the project.
+
+---
+
+#### Estimated Project Hours
+The project was divided into two primary phases: Research and Project Execution, each contributing to a total of 300 hours as follows:
+
+##### 1. Research Phase (20% - 60 hours)
+- **Requirements Analysis**: 20 hours  
+  Detailed examination of project needs and deliverables.
+- **Technology and Methodology Research**: 20 hours  
+  Investigation of tools, platforms, and approaches applicable to the project.
+- **Market Analysis for Similar Solutions**: 10 hours  
+  Study of existing products or systems for comparative insights.
+- **Feasibility Study**: 10 hours  
+  Evaluation of technical, financial, and logistical viability.
+
+##### 2. Project Execution Phases (80% - 240 hours)
+
+###### Design Phase (50 hours)
+- **Requirements Refinement**: 10 hours  
+  Adjustment and clarification of initial requirements based on research findings.
+- **Hardware and Software Design**: 20 hours  
+  Development of technical schematics, architectures, and flowcharts.
+- **Prototyping and Testing**: 20 hours  
+  Creation and evaluation of preliminary versions of hardware and software.
+
+###### Mapping and Navigation Development (110 hours)
+- **Movement Control Software**: 20 hours  
+  Implementation of control algorithms for motor operation.
+- **Autonomous Navigation Algorithms**: 70 hours  
+  Development of path planning and obstacle avoidance logic.
+- **Testing Navigation and Detection**: 20 hours  
+  Verification of mapping accuracy and obstacle detection functionality.
+
+###### Hardware Implementation and Testing (40 hours)
+- **Hardware Integration**: 20 hours  
+  Assembly of hardware components into a cohesive system.
+- **Testing and Validation**: 20 hours  
+  Validation of hardware performance and compatibility.
+
+###### Software and Hardware Integration (20 hours)
+- **Integration of Components**: 20 hours  
+  Synchronization of software and hardware functionalities.
+
+###### Testing, Refinement, and Deployment (40 hours)
+- **Comprehensive Testing**: 10 hours  
+  End-to-end validation of the entire system.
+- **Refinement and Optimization**: 25 hours  
+  Adjustments to enhance efficiency and reliability.
+- **Deployment Planning**: 5 hours  
+  Preparation for real-world deployment and demonstration.
+
+---
+
+##### Estimated Project Costs
+The project budget was strictly constrained to the $1,084.85 grant. The table below outlines the materials and associated costs:
+
+| Material                  | Quantity | Unit Cost | Total Cost |
+|---------------------------|----------|-----------|------------|
+| PVC Pipes                | 6        | $7.00     | $42.00     |
+| Brushless Motor          | 2        | $64.00    | $128.00    |
+| Side/Bottom Sonar Sensor | 2        | $28.00    | $56.00     |
+| Front Sonar Sensor       | 1        | $460.00   | $460.00    |
+| Orientation Sensor       | 1        | $35.00    | $35.00     |
+| DC to DC Converter       | 1        | $55.00    | $55.00     |
+| LIPO Battery (2x)        | 1        | $33.00    | $33.00     |
+| USB Buck Converter (2x)  | 1        | $16.00    | $16.00     |
+| UART to USB              | 3        | $9.00     | $27.00     |
+| Epoxy                    | 1        | $14.00    | $14.00     |
+| Corrosion X              | 1        | $29.00    | $29.00     |
+| Raspberry Pi 5           | 1        | $91.00    | $91.00     |
+| Shrink Wrap              | 1        | $9.00     | $9.00      |
+| M3 Screw Kit             | 1        | $22.00    | $22.00     |
+| Zip Ties                 | 1        | $12.00    | $12.00     |
+| Micro USB Cable          | 1        | $7.00     | $7.00      |
+| USB C Cable              | 1        | $8.00     | $8.00      |
+| Cable Gland IP68         | 1        | $15.00    | $15.00     |
+| Pool Rental              | 1        | $90.00    | $90.00     |
+| **Total Cost**           |          |           | **$1,149.00** |
+| **Grant Budget**         |          |           | **$1,084.85** |
+
+---
+
+This comprehensive breakdown ensures clarity in resource allocation, project planning, and financial management.
+
+
+#### 3.2.2 Physical Limitations
+
+#### 3.2.3 Scheduling constraints
+
+#### 3.2.4 Safety considerations 
+
+
 ### 3.3 Applicable Standards
 This section lists the engineering standards applicable to the design (if any). For example, standards for:
 - USB
