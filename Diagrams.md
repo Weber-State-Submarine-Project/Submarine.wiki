@@ -18,13 +18,6 @@ This section provides an overview of the key diagrams used in the design and imp
 
 ---
 
-## Software Diagram
-
-(Include or upload the software diagram here if available.)  
-**Description**: This diagram should depict the software architecture, showing the flow of data between nodes, topics, and the control logic implemented in ROS 2.
-
----
-
 ## Behavior Tree Diagram
 [![Behavior Tree PDF](https://github.com/user-attachments/assets/ca344831-4801-4433-8673-062602a4e712)](https://github.com/user-attachments/files/17838925/Behavior_Tree.pdf)
 
