@@ -47,24 +47,17 @@ There are two main focuses, a vehicle able to autonomously create 3D maps of a r
 
 
 ### 3.2 Constraints
-This section enumerates the design constraints (i.e., what limitations are imposed on the design). Constraints include:
-- Cost
-- Physical limitations
-- Scheduling constraints
-- Safety considerations  
 
-Often, constraints are verified through analysis rather than direct testing.
-
-### 3.2.1 Materials, Costs, and Hours
+#### 3.2.1 Materials, Costs, and Hours
 
 The project required significant time and resources, combining labor, research, design, and implementation efforts. The total estimated effort amounted to over 300 hours per team member, with a detailed breakdown provided below. The financial constraint was set by an OUR grant of $1,084.85, which defined the allowable budget for the components and materials used in the project.
 
 ---
 
-#### Estimated Project Hours
-The project was divided into two primary phases: Research and Project Execution, each contributing to a total of 300 hours as follows:
+##### Estimated Project Hours
+The project was divided into two primary phases: Research and Project Execution, each contributing to a estimated 300 hours as follows:
 
-##### 1. Research Phase (20% - 60 hours)
+###### 1. Research Phase (20% - 60 hours)
 - **Requirements Analysis**: 20 hours  
   Detailed examination of project needs and deliverables.
 - **Technology and Methodology Research**: 20 hours  
@@ -74,9 +67,9 @@ The project was divided into two primary phases: Research and Project Execution,
 - **Feasibility Study**: 10 hours  
   Evaluation of technical, financial, and logistical viability.
 
-##### 2. Project Execution Phases (80% - 240 hours)
+###### 2. Project Execution Phases (80% - 240 hours)
 
-###### Design Phase (50 hours)
+####### Design Phase (50 hours)
 - **Requirements Refinement**: 10 hours  
   Adjustment and clarification of initial requirements based on research findings.
 - **Hardware and Software Design**: 20 hours  
@@ -84,7 +77,7 @@ The project was divided into two primary phases: Research and Project Execution,
 - **Prototyping and Testing**: 20 hours  
   Creation and evaluation of preliminary versions of hardware and software.
 
-###### Mapping and Navigation Development (110 hours)
+####### Mapping and Navigation Development (110 hours)
 - **Movement Control Software**: 20 hours  
   Implementation of control algorithms for motor operation.
 - **Autonomous Navigation Algorithms**: 70 hours  
@@ -92,23 +85,25 @@ The project was divided into two primary phases: Research and Project Execution,
 - **Testing Navigation and Detection**: 20 hours  
   Verification of mapping accuracy and obstacle detection functionality.
 
-###### Hardware Implementation and Testing (40 hours)
+####### Hardware Implementation and Testing (40 hours)
 - **Hardware Integration**: 20 hours  
   Assembly of hardware components into a cohesive system.
 - **Testing and Validation**: 20 hours  
   Validation of hardware performance and compatibility.
 
-###### Software and Hardware Integration (20 hours)
+####### Software and Hardware Integration (20 hours)
 - **Integration of Components**: 20 hours  
   Synchronization of software and hardware functionalities.
 
-###### Testing, Refinement, and Deployment (40 hours)
+####### Testing, Refinement, and Deployment (20 hours)
 - **Comprehensive Testing**: 10 hours  
   End-to-end validation of the entire system.
-- **Refinement and Optimization**: 25 hours  
+- **Refinement and Optimization**: 5 hours  
   Adjustments to enhance efficiency and reliability.
 - **Deployment Planning**: 5 hours  
   Preparation for real-world deployment and demonstration.
+
+Although the estimated time was 300 hours each, there was more than 300+ hours contributed towards the project.
 
 ---
 
@@ -145,6 +140,28 @@ This comprehensive breakdown ensures clarity in resource allocation, project pla
 
 
 #### 3.2.2 Physical Limitations
+
+The design and functionality of the autonomous pool mapping system are constrained by several physical factors, including environmental conditions, component specifications, and operational requirements:
+
+##### **1. Pool Environment**
+- The system is optimized for rectangular pools and may not perform accurately in irregular or non-standard pool shapes.
+- Depth limitations of the sonar sensors restrict their usage to pools with a maximum depth within the sensors' range.
+
+##### **2. Device Dimensions**
+- The boat’s size and shape are constrained by the need for compactness to ensure easy deployment and maneuverability within the confined space of a pool.
+- A balance had to be maintained between the boat’s buoyancy, weight distribution, and stability to prevent capsizing during operation.
+
+##### **3. Sensor Coverage**
+- Sonar sensors have a limited field of view and range, requiring precise positioning and alignment to capture accurate data.
+- The side and down sonar sensors must be positioned at specific angles and distances from the pool walls and floor for effective mapping.
+
+##### **4. Power Constraints**
+- The use of a lightweight design limits the battery capacity, which impacts the duration of mapping missions. Prolonged operation may require recharging or battery replacement.
+
+##### **5. Waterproofing**
+- Electronics must remain fully sealed to prevent water damage. This introduces design challenges in routing cables and ensuring that connectors maintain a waterproof seal.
+- Prolonged exposure to chlorine and other pool chemicals can degrade materials, requiring additional protective coatings and careful material selection.
+
 
 #### 3.2.3 Scheduling constraints
 
