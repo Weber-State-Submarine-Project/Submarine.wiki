@@ -2,9 +2,6 @@
 
 The technical design document serves to fully document the engineering design and should be written in such a way that an engineer with similar skills can understand, replicate, or modify your design.
 
-## Format
-The format of this document varies, but a good technical design will include, at a minimum, the following sections:
-
 ## 1. Introduction
 
 Maintaining pools is a challenging task, and neglect can lead to costly repairs. For example, the Roy Complex faced a two-year shutdown due to significant issues, including broken boilers, rusted and damaged pool floors, and other structural problems. These challenges resulted in a $2 million repair and renovation effort.
