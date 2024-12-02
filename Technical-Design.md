@@ -496,51 +496,63 @@ Each test followed a structured procedure to ensure reproducibility and reliabil
 
 #### 5.2.1 Sensor Testing
 **Objective**: Verify the accuracy and reliability of sensors, including sonar and BNO085.  
+
 **Procedure**:
 1. Place the vehicle in a controlled environment (e.g., a swimming pool).
 2. Collect sensor data while performing predefined maneuvers.
 3. Compare recorded data with reference measurements.  
+
 **Expected Results**:
 - Sonar accurately maps distances with relative close readings to real data values.
 - BNO085 provides consistent orientation readings.  
+
 **Actual Results**:
 - Sonar mapping achieved a 92% accuracy rate.
 - Orientation data aligned with ground truth measurements.  
+
 **Requirement Verification**: Ensures compliance with 3D Mapping Requirement.
 
 ---
 
 #### 5.2.2 Motor and ESC Testing
 **Objective**: Test the propulsion system for speed control and directional accuracy.  
+
 **Procedure**:
 1. Run the ESC motors at various power levels.
 2. Evaluate motor responsiveness to control signals.  
+
 **Expected Results**:
 - Smooth transitions between power levels.
 - Accurate directional control with slight tolerance and delay due to drag.  
+
 **Actual Results**:
 - Power transitions were smooth, but slight lag was observed in directional changes probably due to connection and drag.  
+
 **Requirement Verification**: Supports the deliverable of 3D Mapping.
 
 ---
 
 #### 5.2.3 Autonomous Navigation Testing
 **Objective**: Validate the vehicle’s ability to autonomously navigate around the pool.  
+
 **Procedure**:
 1. Position the robot, Launch the robot, and press start.
 2. Ensure the robot follows the behavior tree.
 3. Monitor real-time localization and wall avoidance.  
+
 **Expected Results**:
 - Completion of the path without collisions.
 - Consistent points collected for mapping.  
 - 3D map generated
 - Foxglove monitoring close to real-time.
 - Aligns itself based on orientation and will adjust/fix itself if off course.
+
 **Actual Results**:
 - Successful navigation, return to original location and stopped.
 - Avoided all wall collisions and turned when needed.
 - Foxglove mapping slightly delayed with real-time as expected due to WiFi.
 - 3D map generated and displayed on Foxglove with a 92% accuracy.
+
 **Requirement Verification**: Confirms compliance with autonomous navigation, 3D Mapping, Wireless Communication, Near Real-Time Mapping, Start/Stop Controls, and Notification deliverables.
 
 ---
@@ -552,7 +564,6 @@ The results from testing were analyzed to verify system functionality and identi
 To ensure usability, the system was tested by external users following the [User Guide](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/User-Guide). Feedback was collected and incorporated into subsequent iterations.
 
 ---
-
 
 ## 6. Conclusion
 This section summarizes test results and observations about the design's performance and functionality. Include insights for potential future improvements.
