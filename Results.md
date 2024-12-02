@@ -21,7 +21,7 @@
 
 #### Individual Measurements
 
-| **Measurement**           | **Real Value (m)** | **Measured Value (m)** | **Percent Error (%)** | **Accuracy (%)** |
+| **Measurement**           | **Real Value (m)** | **3D Map Value (m)** | **Percent Error (%)** | **Accuracy (%)** |
 |---------------------------|--------------------|-------------------------|------------------------|------------------|
 | **Total Length**          | 22.6              | 21                     | 7.08%                 | 92.92%           |
 | **Total Width**           | 10.7              | 10.8                   | 0.93%                 | 99.07%           |
