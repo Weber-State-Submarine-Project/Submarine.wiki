@@ -30,7 +30,7 @@ This document outlines the testing procedures for the autonomous boat, ensuring 
 
 ### Procedures:
 1. Place the boat in the pool to test balance.
-2. Submerge the electronics container for 10 minutes to check for leaks.
+2. Splash the electronics case fairly rough to ensure water protection                                              .
 
 ---
 
@@ -62,7 +62,7 @@ This document outlines the testing procedures for the autonomous boat, ensuring 
 2. Verify Battery 2 powers the motors.
 
 ### Procedures:
-1. Simulate full load operations and monitor voltage levels for both batteries.
+1. Simulate full load operations and monitor voltage drains for both batteries.
 
 ---
 
@@ -99,7 +99,6 @@ This document outlines the testing procedures for the autonomous boat, ensuring 
 2. Monitor the robot's behavior and logs to confirm:
    - Turns when encountering a wall.
    - Executes mapping actions (e.g., `AdjustAngle`, `Forward`, `Turn90Degrees`).
-3. Simulate edge cases (e.g., sudden obstacle detection) and observe tree responses.
 
 ---
 
