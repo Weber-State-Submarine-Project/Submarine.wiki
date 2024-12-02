@@ -377,7 +377,7 @@ The BNO085 is responsible for orientation sensing, which is critical for navigat
 Refer to the [BNO085 Orientation Sensor wiki page](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/HW-Orientation-Sensor) for detailed insights.
 
 ### 4.2 Software Design
-The software design focuses on the algorithms, simulations, and control systems that govern the autonomous behavior of the water vehicle. Below is an overview of each software component and its role in the system, with links to detailed documentation.
+The software design focuses on the algorithms, simulations, and control systems that govern the autonomous behavior of the boat. Below is an overview of each software component and its role in the system, with links to detailed documentation.
 
 #### 4.2.1 Simulation
 The simulation environment allows testing and validating the software components in a virtual setting before deploying them on the hardware. Key aspects include:
@@ -430,6 +430,7 @@ Learn more at the [Sonars wiki page](https://github.com/Weber-State-Submarine-Pr
 The ESC motor control software manages the propulsion system, including:
 - Translating behavior tree commands into motor control signals.
 - Supporting forward, reverse, and turning motions.
+- Arming the ESC.
 
 Detailed documentation is available on the [ESC Motors wiki page](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/SW-ESC-Motors).
 
@@ -437,8 +438,7 @@ Detailed documentation is available on the [ESC Motors wiki page](https://github
 
 #### 4.2.7 BNO085 Orientation Sensor
 The BNO085 software integrates orientation data into the navigation system. Features include:
-- Real-time data acquisition from the BNO085 sensor.
-- Calculating angular velocity and acceleration for precise control.
+- Real-time data (imu) acquisition from the BNO085 sensor.
 
 Visit the [BNO085 wiki page](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/SW-Orientation-Sensor) for more details.
 
@@ -447,7 +447,6 @@ Visit the [BNO085 wiki page](https://github.com/Weber-State-Submarine-Project/Su
 #### 4.2.8 Manual Controller
 The manual controller software enables manual control of the vehicle for testing and overrides. It includes:
 - Mapping joystick inputs to motor commands.
-- Integration with behavior trees for seamless transitions.
 
 For more details, see the [Manual Controller wiki page](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Manual-Control).
 
@@ -457,6 +456,8 @@ For more details, see the [Manual Controller wiki page](https://github.com/Weber
 Foxglove provides a visualization and debugging tool for the vehicle’s data and state. It includes:
 - Real-time monitoring of system metrics.
 - Debugging visualization for navigation and sensor data.
+- Start/Stop buttons for mapping.
+- Displays 3D map when finished.
 
 For additional details, visit the [Foxglove wiki page](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Foxglove).
 
@@ -469,15 +470,89 @@ The launch file orchestrates the initialization and coordination of all software
 
 Learn more on the [Launch File wiki page](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/SW-Launch).
 
-
 ---
 
 ## 5. Testing
-This section enumerates the tests performed to verify that the design meets the requirements. For each test:
-- Describe the test procedure
-- State the expected results
-- Present the actual results
-- Link the test to specific requirement(s)
+Testing is critical to ensure that the design meets the functional, performance, and safety requirements. This section outlines the tests performed, including procedures, expected outcomes, actual results, and their relation to specific requirements.
+
+### 5.1 Overview
+The testing process was divided into three key phases:
+1. **Unit Testing**: Verifying the functionality of individual components (e.g., sensors, motors, control algorithms).
+2. **Integration Testing**: Ensuring the seamless interaction between hardware and software components.
+3. **System Testing**: Validating the overall system performance in real-world scenarios.
+
+For detailed testing procedures and plans, refer to the [Test Plan wiki page](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Test-Plan).
+
+---
+
+### 5.2 Test Procedures
+Each test followed a structured procedure to ensure reproducibility and reliability:
+- **Test Procedure**: A step-by-step guide outlining how the test was conducted.
+- **Expected Results**: What was anticipated based on design requirements.
+- **Actual Results**: The observed outcomes during the test.
+- **Requirement Verification**: Links to specific design requirements tested.
+
+---
+
+#### 5.2.1 Sensor Testing
+**Objective**: Verify the accuracy and reliability of sensors, including sonar and BNO085.  
+**Procedure**:
+1. Place the vehicle in a controlled environment (e.g., a swimming pool).
+2. Collect sensor data while performing predefined maneuvers.
+3. Compare recorded data with reference measurements.  
+**Expected Results**:
+- Sonar accurately maps distances with relative close readings to real data values.
+- BNO085 provides consistent orientation readings.  
+**Actual Results**:
+- Sonar mapping achieved a 92% accuracy rate.
+- Orientation data aligned with ground truth measurements.  
+**Requirement Verification**: Ensures compliance with 3D Mapping Requirement.
+
+---
+
+#### 5.2.2 Motor and ESC Testing
+**Objective**: Test the propulsion system for speed control and directional accuracy.  
+**Procedure**:
+1. Run the ESC motors at various power levels.
+2. Evaluate motor responsiveness to control signals.  
+**Expected Results**:
+- Smooth transitions between power levels.
+- Accurate directional control with slight tolerance and delay due to drag.  
+**Actual Results**:
+- Power transitions were smooth, but slight lag was observed in directional changes probably due to connection and drag.  
+**Requirement Verification**: Supports the deliverable of 3D Mapping.
+
+---
+
+#### 5.2.3 Autonomous Navigation Testing
+**Objective**: Validate the vehicle’s ability to autonomously navigate around the pool.  
+**Procedure**:
+1. Position the robot, Launch the robot, and press start.
+2. Ensure the robot follows the behavior tree.
+3. Monitor real-time localization and wall avoidance.  
+**Expected Results**:
+- Completion of the path without collisions.
+- Consistent points collected for mapping.  
+- 3D map generated
+- Foxglove monitoring close to real-time.
+- Aligns itself based on orientation and will adjust/fix itself if off course.
+**Actual Results**:
+- Successful navigation, return to original location and stopped.
+- Avoided all wall collisions and turned when needed.
+- Foxglove mapping slightly delayed with real-time as expected due to WiFi.
+- 3D map generated and displayed on Foxglove with a 92% accuracy.
+**Requirement Verification**: Confirms compliance with autonomous navigation, 3D Mapping, Wireless Communication, Near Real-Time Mapping, Start/Stop Controls, and Notification deliverables.
+
+---
+
+### 5.3 Results Summary
+The results from testing were analyzed to verify system functionality and identify areas for improvement. A summary of test outcomes is documented on the [Results wiki page](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Results).
+
+### 5.4 User Testing and Feedback
+To ensure usability, the system was tested by external users following the [User Guide](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/User-Guide). Feedback was collected and incorporated into subsequent iterations.
+
+---
+
 
 ## 6. Conclusion
 This section summarizes test results and observations about the design's performance and functionality. Include insights for potential future improvements.
