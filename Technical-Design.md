@@ -107,9 +107,9 @@ Although the estimated time was 300 hours each, there was more than 300+ hours c
 ##### Estimated Project Costs
 The project budget was strictly constrained to the $1,084.85 grant. The table below outlines the materials and associated costs:
 
-| Material                  | Quantity | Unit Cost | Total Cost |
-|---------------------------|----------|-----------|------------|
-| PVC Pipes                | 6        | $7.00     | $42.00     |
+| Material                 | Quantity | Unit Cost | Total Cost |
+|--------------------------|----------|-----------|------------|
+| PVC Pipes                | 10       | $7.00     | $70.00     |
 | Brushless Motor          | 2        | $64.00    | $128.00    |
 | Side/Bottom Sonar Sensor | 2        | $28.00    | $56.00     |
 | Front Sonar Sensor       | 1        | $460.00   | $460.00    |
@@ -117,7 +117,7 @@ The project budget was strictly constrained to the $1,084.85 grant. The table be
 | DC to DC Converter       | 1        | $55.00    | $55.00     |
 | LIPO Battery (2x)        | 1        | $33.00    | $33.00     |
 | USB Buck Converter (2x)  | 1        | $16.00    | $16.00     |
-| UART to USB              | 3        | $9.00     | $27.00     |
+| UART to USB (2x)         | 2        | $9.00     | $18.00     |
 | Epoxy                    | 1        | $14.00    | $14.00     |
 | Corrosion X              | 1        | $29.00    | $29.00     |
 | Raspberry Pi 5           | 1        | $91.00    | $91.00     |
@@ -128,7 +128,7 @@ The project budget was strictly constrained to the $1,084.85 grant. The table be
 | USB C Cable              | 1        | $8.00     | $8.00      |
 | Cable Gland IP68         | 1        | $15.00    | $15.00     |
 | Pool Rental              | 1        | $90.00    | $90.00     |
-| **Total Cost**           |          |           | **$1,149.00** |
+| **Total Cost**           |          |           | **$1,168.00** |
 | **Grant Budget**         |          |           | **$1,084.85** |
 
 ---
