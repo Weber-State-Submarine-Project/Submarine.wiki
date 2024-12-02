@@ -314,21 +314,73 @@ By exploring and rejecting these alternatives, the project team was able to focu
 ---
 
 ## 4. Design Details
-This section provides sufficient detail for another engineer to understand and duplicate your design.  
-- Avoid including full schematics and code listings here (those belong in the Appendices).
-- Include excerpts as figures if they clarify key points.  
+This section provides sufficient detail for another engineer to understand and duplicate your design. While this document summarizes key aspects of the hardware, more detailed schematics, diagrams, and full code listings can be found in the Appendices or referenced links.
 
-As a general rule, this section should constitute more than half of the technical design document (excluding Appendices).
+### 4.1 Hardware Design
+The hardware design encompasses the physical construction, waterproofing, sensors, motors, and orientation systems required to build the autonomous water vehicle. Below is an overview of each hardware component and its role in the system, with links to detailed documentation.
 
-### Hardware Design
+#### 4.1.1 Boat Construction
+The boat's construction serves as the foundation of the autonomous system. It ensures stability, buoyancy, and sufficient space for electronics and motors. The design includes:
+- Materials used for the hull and frame.
+- Weight distribution for balanced operation.
+- Mounting points for sensors, motors, and the electronics box.
 
-[]()
-[]()
-[]()
-[]()
-[]()
+For a detailed explanation, visit the [Boat Construction wiki page](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Boat-Construction).
 
-### Software Design
+---
+
+#### 4.1.2 Electronics Box and Waterproofing
+The electronics box houses all critical components, ensuring protection against water damage while maintaining functionality. Key aspects include:
+- The design of waterproof seals and gaskets.
+- Internal layout for easy cable management and heat dissipation.
+- Access points for connectors to external components (motors, sensors, etc.).
+
+For an in-depth guide, see the [Electronics Box and Waterproofing wiki page](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Electronic-Box).
+
+---
+
+#### 4.1.3 Sonars
+Sonars are crucial for mapping the pool environment and detecting obstacles. This section covers:
+- Types of sonars used and their specifications.
+- Placement on the boat for optimal field of view.
+- Integration with the data processing pipeline.
+
+More details can be found on the [Sonars wiki page](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Sonar).
+
+---
+
+#### 4.1.4 ESC Motors
+The ESC (Electronic Speed Controllers) and motors enable propulsion and maneuvering. This section includes:
+- The selection of ESCs and motors based on power and efficiency.
+- Control strategies for forward, reverse, and turning.
+- Electrical and mechanical integration with the boat's design.
+
+Learn more at the [ESC Motors wiki page](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Motor).
+
+---
+
+#### 4.1.5 BNO085 Orientation Sensor
+The BNO085 is responsible for orientation sensing, which is critical for navigation and stabilization. This section outlines:
+- The sensor's capabilities (e.g., linear acceleration, angular velocity, orientation data).
+- Placement on the boat to minimize interference.
+- Communication with the Raspberry Pi for real-time data acquisition.
+
+Refer to the [BNO085 Orientation Sensor wiki page](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/HW-Orientation-Sensor) for detailed insights.
+
+### 4.2 Software Design
+
+[Simulation](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Simulation)
+[Behavior Tree](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Behavior-Tree)
+[Map Creation](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Map-Creation)
+[Robot Localization (Velocity)](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Robot-Localization)
+[Sonars](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/SW-Sonar)
+[ESC Motors](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/SW-ESC-Motors)
+[BNO085](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/SW-Orientation-Sensor)
+[Manual Controller](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Manual-Control)
+[Foxglove](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Foxglove)
+[Launch File](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/SW-Launch)
+
+---
 
 ## 5. Testing
 This section enumerates the tests performed to verify that the design meets the requirements. For each test:
