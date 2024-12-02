@@ -621,16 +621,47 @@ Acknowledgments:
 - **Professor Dr. Jonathan West**: For his invaluable guidance in teaching robotics principles and the fundamentals of ROS2, which played a crucial role in this project's success.
 
 ## 8. Appendices
-This simply references the github wiki page:
+This simply references the Github wiki pages seen on the side bar:
 
-### Home
+#### Home
+- [Project Introduction](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Project-Introduction)
+- [Deliverables](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Deliverables)
+- [Diagrams](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Diagrams)
+- [Pinout](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Pinout)
+- [User Guide](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/User-Guide)
+- [Results](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Results)
 
-### Installation/Dependencies
+#### Installation/Dependencies
+- [Setting up Pi](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Setting-Up-Pi)
+- [Setting up ROS2](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Setting-up-ROS2)
+- [Installing Dependencies](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Installing-Dependencies)
 
-### Hardware
+#### Hardware
+- [Components](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Components)
+- [Boat Construction](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Boat-Construction)
+- [Electronics Box & Waterproofing](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Electronic-Box)
+- [Sonars](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Sonar)
+- [ESC Motors](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Motor)
+- [Orientation Sensor](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/HW-Orientation-Sensor)
 
-### Software
+#### Software
+- [RQT Graph](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/RQT-Graph)
+- [Simulation](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Simulation)
+- [Behavior Tree](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Behavior-Tree)
+- [Map Creation](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Map-Creation)
+- [Robot Localization (Velocity)](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Robot-Localization)
+- [Sonars](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/SW-Sonar)
+- [ESC Motors](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/SW-ESC-Motors)
+- [Orientation Sensor](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/SW-Orientation-Sensor)
+- [Manual Controller](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Manual-Control)
+- [Foxglove](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Foxglove)
+- [Launching Everything](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/SW-Launch)
 
-### Testing
+#### Testing
+- [Test Plan](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Test-Plan)
 
-### Resources
+#### Resources
+- [OUR/Demo Day Poster](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Poster)
+- [SSH](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/SSH)
+- [Data Sheets](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Data-Sheets)
+- [Outdated/Failed Concepts](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Outdated)
