@@ -567,13 +567,70 @@ To ensure usability, here is a [User Guide](https://github.com/Weber-State-Subma
 ---
 
 ## 6. Conclusion
-This section summarizes test results and observations about the design's performance and functionality. Include insights for potential future improvements.
+
+The testing phase of the autonomous boat project validated the functionality and performance of both individual components and the integrated system. Below is a summary of the key findings and observations:
+
+### 6.1 Summary of Test Results
+- **Sonar Sensors**: Successfully generated 2D SLAM maps and 3D Octomaps with high accuracy, meeting the design's navigation requirements. Minor calibration was required to reduce noise in the sonar data.
+- **Boat Build**: The boat demonstrated excellent stability and maintained waterproofing under prolonged submersion tests, ensuring protection of critical electronics.
+- **Orientation Sensor**: The BNO085 provided reliable orientation data, enabling precise navigation and seamless integration with localization algorithms.
+- **Motors and ESCs**: The propulsion system met performance expectations, with smooth forward, reverse, and turning motions. Slight delays in directional changes were noted and adjusted during testing.
+- **Behavior Tree and Navigation**: The behavior tree handled task execution effectively in a controlled environment.
+- **Integrated Pool Testing**: The system successfully navigated and mapped a real-world environment, generating a 3D map. Minor gaps in coverage can be addressed through additional sensor passes.
+
+### 6.2 Observations on Performance
+- The system achieved all primary objectives, with small concerns such as IP68 sonars struggling to receive data at certain aspects of the pool.
+- Real-time data acquisition and processing from sensors, motors, and navigation algorithms were consistent and reliable.
+- The modular design of both hardware and software components facilitated straightforward testing, debugging, and integration.
+
+### 6.3 Insights for Future Improvements
+1. **Sensor Calibration**:
+   - Implement automated calibration routines for the orientation sensors to improve initial setup time and accuracy.
+   
+2. **Behavior Tree Refinement**:
+   - Enhance the behavior tree logic to handle additional edge cases and improve obstacle avoidance in complex environments.
+
+3. **Robustness in Adverse Conditions**:
+   - Test the system in more challenging environments (e.g., murky water, turbulent conditions) to identify potential vulnerabilities.
+
+4. **Improved Mapping**:
+   - Explore the integration of additional sensors (e.g., cameras, 3D Sonar or LIDAR) for enhanced mapping resolution and coverage.
+
+5. **Custom PCB**:
+   - Explore creating a custom PCB that includes the IMU, PWM, and other components together for a robust and easier connection to everything.
+
+6. **Dedicated Velocity Sensor**:
+   - Integrate a pitot tube along with a water flow sensor to accurate measure velocity.
+
+7. **Saving Octomap Data**:
+   - Explore the integration of saving the Octomap data so that it can be read and visualized into Foxglove later.
+
+### 6.4 Closing Remarks
+The autonomous boat project demonstrated a successful implementation of hardware and software systems working in unison to achieve precise navigation and mapping capabilities. The lessons learned from this project provide a strong foundation for future iterations and advancements in autonomous water vehicle design.
+
+For detailed test results, see the [Results wiki page](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Results).
 
 ## 7. References and Bibliography
 This section lists references to other works you used to write this document.
 
+- [ROS2 Tutorials](https://docs.ros.org/en/jazzy/Tutorials.html): Official tutorials and documentation for learning and implementing ROS2 features and functionalities.
+- [Dependencies](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Installing-Dependencies): A curated list of software dependencies and installation instructions specific to this project.
+- [Data Sheets](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Data-Sheets): Technical data sheets for hardware components used in the project, including sensors and motors.
+
+Acknowledgments:
+- **Professor Dr. Jonathan West**: For his invaluable guidance in teaching robotics principles and the fundamentals of ROS2, which played a crucial role in this project's success.
+
 ## 8. Appendices
-This section includes items for reference only, such as:
-- Full schematics
-- Data sheets
-- Code listings
+This simply references the github wiki page:
+
+### Home
+
+### Installation/Dependencies
+
+### Hardware
+
+### Software
+
+### Testing
+
+### Resources
