@@ -322,8 +322,9 @@ The hardware design encompasses the physical construction, waterproofing, sensor
 #### 4.1.1 Boat Construction
 The boat's construction serves as the foundation of the autonomous system. It ensures stability, buoyancy, and sufficient space for electronics and motors. The design includes:
 - Materials used for the hull and frame.
-- Weight distribution for balanced operation.
+- Materials used to counteract the weight of the electronics.
 - Mounting points for sensors, motors, and the electronics box.
+- The entire building process of the boat.
 
 For a detailed explanation, visit the [Boat Construction wiki page](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Boat-Construction).
 
@@ -332,8 +333,8 @@ For a detailed explanation, visit the [Boat Construction wiki page](https://gith
 #### 4.1.2 Electronics Box and Waterproofing
 The electronics box houses all critical components, ensuring protection against water damage while maintaining functionality. Key aspects include:
 - The design of waterproof seals and gaskets.
-- Internal layout for easy cable management and heat dissipation.
 - Access points for connectors to external components (motors, sensors, etc.).
+- CAD models of the box.
 
 For an in-depth guide, see the [Electronics Box and Waterproofing wiki page](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Electronic-Box).
 
@@ -343,7 +344,10 @@ For an in-depth guide, see the [Electronics Box and Waterproofing wiki page](htt
 Sonars are crucial for mapping the pool environment and detecting obstacles. This section covers:
 - Types of sonars used and their specifications.
 - Placement on the boat for optimal field of view.
-- Integration with the data processing pipeline.
+- Pinout integration.
+- Communication procedures.
+- CAD attachment model.
+
 
 More details can be found on the [Sonars wiki page](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Sonar).
 
@@ -354,6 +358,10 @@ The ESC (Electronic Speed Controllers) and motors enable propulsion and maneuver
 - The selection of ESCs and motors based on power and efficiency.
 - Control strategies for forward, reverse, and turning.
 - Electrical and mechanical integration with the boat's design.
+- Communication of ESC Motors.
+- PWM signals.
+- CAD attachment model.
+- Hardware Vs. Software PWM.
 
 Learn more at the [ESC Motors wiki page](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Motor).
 
@@ -362,23 +370,105 @@ Learn more at the [ESC Motors wiki page](https://github.com/Weber-State-Submarin
 #### 4.1.5 BNO085 Orientation Sensor
 The BNO085 is responsible for orientation sensing, which is critical for navigation and stabilization. This section outlines:
 - The sensor's capabilities (e.g., linear acceleration, angular velocity, orientation data).
-- Placement on the boat to minimize interference.
 - Communication with the Raspberry Pi for real-time data acquisition.
+- Pinout Diagram of use.
+- Timing characteristics.
 
 Refer to the [BNO085 Orientation Sensor wiki page](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/HW-Orientation-Sensor) for detailed insights.
 
 ### 4.2 Software Design
+The software design focuses on the algorithms, simulations, and control systems that govern the autonomous behavior of the water vehicle. Below is an overview of each software component and its role in the system, with links to detailed documentation.
 
-[Simulation](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Simulation)
-[Behavior Tree](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Behavior-Tree)
-[Map Creation](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Map-Creation)
-[Robot Localization (Velocity)](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Robot-Localization)
-[Sonars](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/SW-Sonar)
-[ESC Motors](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/SW-ESC-Motors)
-[BNO085](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/SW-Orientation-Sensor)
-[Manual Controller](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Manual-Control)
-[Foxglove](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Foxglove)
-[Launch File](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/SW-Launch)
+#### 4.2.1 Simulation
+The simulation environment allows testing and validating the software components in a virtual setting before deploying them on the hardware. Key aspects include:
+- Simulating the physical behavior of the boat.
+- Testing navigation and control algorithms.
+- Reducing risks in real-world deployment.
+
+For more details, visit the [Simulation wiki page](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Simulation).
+
+---
+
+#### 4.2.2 Behavior Tree
+The behavior tree governs the decision-making process of the vehicle. This modular structure enables:
+- High-level control of autonomous behavior.
+- Implementation of task priorities and conditions.
+- Flexibility in extending or modifying behaviors.
+
+Learn more on the [Behavior Tree wiki page](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Behavior-Tree).
+
+---
+
+#### 4.2.3 Map Creation
+Mapping is essential for the vehicle's ability to navigate and understand its environment. The software:
+- Processes sonar data to generate a 3D map of the pool.
+- Handles data filtering and merging from multiple sensors.
+
+For additional information, see the [Map Creation wiki page](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Map-Creation).
+
+---
+
+#### 4.2.4 Robot Localization (Velocity)
+Localization is critical for tracking the vehicle’s position and velocity in the pool. This component involves:
+- Estimating velocity using onboard sensors.
+- Maintaining an accurate state representation for navigation.
+
+Refer to the [Robot Localization wiki page](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Robot-Localization).
+
+---
+
+#### 4.2.5 Sonars
+The sonar software processes raw sensor data to detect objects and create a representation of the environment. This includes:
+- Filtering noise from sonar data.
+- Integrating sonar data with the mapping and navigation system.
+
+Learn more at the [Sonars wiki page](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/SW-Sonar).
+
+---
+
+#### 4.2.6 ESC Motors
+The ESC motor control software manages the propulsion system, including:
+- Translating behavior tree commands into motor control signals.
+- Supporting forward, reverse, and turning motions.
+
+Detailed documentation is available on the [ESC Motors wiki page](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/SW-ESC-Motors).
+
+---
+
+#### 4.2.7 BNO085 Orientation Sensor
+The BNO085 software integrates orientation data into the navigation system. Features include:
+- Real-time data acquisition from the BNO085 sensor.
+- Calculating angular velocity and acceleration for precise control.
+
+Visit the [BNO085 wiki page](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/SW-Orientation-Sensor) for more details.
+
+---
+
+#### 4.2.8 Manual Controller
+The manual controller software enables manual control of the vehicle for testing and overrides. It includes:
+- Mapping joystick inputs to motor commands.
+- Integration with behavior trees for seamless transitions.
+
+For more details, see the [Manual Controller wiki page](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Manual-Control).
+
+---
+
+#### 4.2.9 Foxglove
+Foxglove provides a visualization and debugging tool for the vehicle’s data and state. It includes:
+- Real-time monitoring of system metrics.
+- Debugging visualization for navigation and sensor data.
+
+For additional details, visit the [Foxglove wiki page](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Foxglove).
+
+---
+
+#### 4.2.10 Launch File
+The launch file orchestrates the initialization and coordination of all software components. It ensures:
+- Proper startup sequence for critical systems.
+- Configurable options for different operating modes.
+
+Learn more on the [Launch File wiki page](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/SW-Launch).
+
 
 ---
 
