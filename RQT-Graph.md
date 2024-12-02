@@ -18,8 +18,8 @@ The following RQT graph provides a visual representation of the ROS2 nodes and t
 - **EKF Node**: Combines sensor data to estimate the robot's position.
 - **Exec Node**: Manages decision-making and task execution. This is the behavior tree
 - **octomap_server**: Creates the 3D map
-- **orientation**: Grabs data from the BNO085 and publishes to /orientation_topic
-- **speed_sensor**: Calculates velocity and publishes it to /odom
+- **orientation**: Grabs data from the BNO085 and publishes to `/orientation_topic`
+- **speed_sensor**: Calculates velocity and publishes it to `/odom`
 - **joy_to_esc**: Takes the controller inputs and allows the user to control the motors manually.
 
 ### Key Topics:
