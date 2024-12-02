@@ -552,6 +552,7 @@ Each test followed a structured procedure to ensure reproducibility and reliabil
 - Avoided all wall collisions and turned when needed.
 - Foxglove mapping slightly delayed with real-time as expected due to WiFi.
 - 3D map generated and displayed on Foxglove with a 92% accuracy.
+- Was able to fix orientation and position after being pushed from pool jet
 
 **Requirement Verification**: Confirms compliance with autonomous navigation, 3D Mapping, Wireless Communication, Near Real-Time Mapping, Start/Stop Controls, and Notification deliverables.
 
@@ -560,8 +561,8 @@ Each test followed a structured procedure to ensure reproducibility and reliabil
 ### 5.3 Results Summary
 The results from testing were analyzed to verify system functionality and identify areas for improvement. A summary of test outcomes is documented on the [Results wiki page](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/Results).
 
-### 5.4 User Testing and Feedback
-To ensure usability, the system was tested by external users following the [User Guide](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/User-Guide). Feedback was collected and incorporated into subsequent iterations.
+### 5.4 User Testing
+To ensure usability, here is a [User Guide](https://github.com/Weber-State-Submarine-Project/Submarine/wiki/User-Guide).
 
 ---
 
