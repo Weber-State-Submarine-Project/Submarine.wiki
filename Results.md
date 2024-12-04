@@ -1,3 +1,8 @@
+# Introduction
+
+This page presents the outcomes of the autonomous pool mapping project, showcasing the system's performance and the data collected during testing. The results demonstrate the effectiveness of the design and highlight the project's ability to meet its objectives within the specified constraints.
+
+
 # Weber State University Pool (November 13, 2024)
 
 ### Video of Navigation
