@@ -270,7 +270,7 @@ The autonomous pool mapping system operates as a modular design where hardware c
 
 #### **Key Components**
 - **Sensors**: Sonar sensors (front, side, and down) provide distance measurements for mapping and navigation.
-- **Actuators**: Motors controlled via the PWM Hat enable propulsion and maneuverability.
+- **Thrusters**: Motors controlled via the PWM Hat enable propulsion and maneuverability.
 - **Controller**: The Raspberry Pi serves as the central processor, managing sensor data, motor control, and user interactions.
 - **Software Nodes**: ROS 2 nodes process sensor inputs, execute navigation algorithms, and publish data to topics for real-time monitoring.
 
