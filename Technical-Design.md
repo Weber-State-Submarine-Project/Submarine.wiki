@@ -1,6 +1,6 @@
 # Technical Design
 
-The technical design document serves to fully document the engineering design and should be written in such a way that an engineer with similar skills can understand, replicate, or modify your design.
+The technical design document serves to fully document the engineering design.
 
 ## 1. Introduction
 
