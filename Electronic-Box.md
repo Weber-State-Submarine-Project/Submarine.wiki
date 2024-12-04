@@ -38,6 +38,17 @@ Research revealed that **CorrosionX**, a lubricant designed to prevent corrosion
 
 ---
 
+## Electronics Box Dimensions
+
+| **Dimension**        | **Measurement** |
+|-----------------------|-----------------|
+| Inside (L x W)        | 260 x 260 mm   |
+| Outside (L x W)       | 270 x 270 mm   |
+| Height (without lid)  | 65 mm          |
+| Height (with lid)     | 70 mm          |
+
+---
+
 ## CAD Design
 
 Below is the CAD model of the custom-designed electronics box:
